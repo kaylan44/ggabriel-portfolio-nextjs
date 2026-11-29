@@ -1,5 +1,8 @@
 import { getI18n } from "@/locales/server";
 import { ValidCategory, ValidExpType, ValidSkills } from "./constants";
+import invoiceLlmHero from "@/public/projects/invoice-llm-analyzer/invoice-llm-hero.jpg";
+import invoiceLlmDetailView from "@/public/projects/invoice-llm-analyzer/invoice-llm-detail-view.jpg";
+import invoiceLlmValidation from "@/public/projects/invoice-llm-analyzer/invoice-llm-validation.jpg";
 import balijewelryhome from "@/public/projects/balijewelry/balijewelryhome.png";
 import horizonsCover from "@/public/projects/horizonspossibles/horizons-cover.png";
 import horizonsHomepage from "@/public/projects/horizonspossibles/horizons-homepage.png";
@@ -150,6 +153,53 @@ export async function createProjects(): Promise<ProjectInterface[]> {
 
   return (
     [
+      {
+        id: "invoice-llm-analyzer",
+        companyName: "Invoice LLM Analyzer",
+        type: "Personal",
+        category: ["Full Stack", "Backend", "AI"],
+        shortDescription:
+          i18n('projects.invoicellmanalyzer.description'),
+        websiteLink:
+          "https://invoice-llm-analyzer.vercel.app/",
+        githubLink: "https://github.com/kaylan44/invoice-llm-analyzer",
+        techStack: ["Next.js", "React", "Tailwind CSS", "Typescript", "Python", "FastAPI", "PostgreSQL", "RAG", "Docker"],
+        startDate: new Date("2026-11-01"),
+        endDate: new Date("2026-11-27"),
+        companyLogoImg: invoiceLlmHero,
+        pagesInfoArr: [
+          {
+            title: "Invoice Dashboard",
+            description:
+              i18n('projects.invoicellmanalyzer.desktopdesc'),
+            imgArr: [invoiceLlmHero],
+          },
+          {
+            title: "Invoice Detail",
+            description:
+              i18n('projects.invoicellmanalyzer.detaildesc'),
+            imgArr: [invoiceLlmDetailView],
+          },
+          {
+            title: "Human Review",
+            description:
+              i18n('projects.invoicellmanalyzer.reviewdesc'),
+            imgArr: [invoiceLlmValidation],
+          },
+        ],
+        descriptionDetails: {
+          paragraphs: [
+            i18n('projects.invoicellmanalyzer.detailsdesc'),
+          ],
+          bullets: [
+            i18n('projects.invoicellmanalyzer.bullet1'),
+            i18n('projects.invoicellmanalyzer.bullet2'),
+            i18n('projects.invoicellmanalyzer.bullet3'),
+            i18n('projects.invoicellmanalyzer.bullet4'),
+            i18n('projects.invoicellmanalyzer.bullet5'),
+          ],
+        },
+      },
       {
         id: "horizons-possibles",
         companyName: "Horizons Possibles",
