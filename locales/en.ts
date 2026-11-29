@@ -181,5 +181,19 @@ export default {
     'projects.horizonspossibles.bullet3': "13-video testimonials page with client reviews from families and entrepreneurs",
     'projects.horizonspossibles.bullet4': "Conversion-focused structure: WhatsApp CTA, lead-qualifying quiz, and Google Analytics 4 tracking",
 
+    'projects.invoicellmanalyzer.description': "Full-stack invoice analyzer using Gemini LLM to extract, check and review supplier invoices (FR/EN), with pgvector supplier matching.",
+    'projects.invoicellmanalyzer.desktopdesc': "Invoice dashboard showing uploaded documents grouped by status (Validated, To review, Pending) with consistency check flags automatically surfaced in the MOTIFS column.",
+    'projects.invoicellmanalyzer.detaildesc': "Split view showing the original invoice document alongside Gemini-extracted fields: supplier identity (name, VAT, SIRET), invoice metadata, amounts and line items.",
+    'projects.invoicellmanalyzer.reviewdesc': "Human review form flagging consistency issues detected automatically — here, a line-item sum mismatch — allowing an operator to correct extracted data before validation and export.",
+    'projects.invoicellmanalyzer.detailsdesc': `Development of a full-stack invoice analysis pipeline combining a Python/FastAPI backend with a Next.js frontend.
+        Uploaded invoices (PDF, PNG, JPG) are processed by Gemini which extracts structured fields: supplier identity (name, VAT number, SIRET), invoice metadata (number, date, due date, currency) and detailed line items.
+        Automated consistency checks flag anomalies such as missing fields or line-sum mismatches, Gemini embeddings with pgvector power supplier and category matching, and a human review workflow lets operators correct extractions before export.
+        The project also includes an evaluation pipeline with a ground-truth dataset for systematic model and prompt comparison.`,
+    'projects.invoicellmanalyzer.bullet1': "Gemini LLM extraction of supplier, invoice metadata, amounts and line items from PDF/PNG/JPG",
+    'projects.invoicellmanalyzer.bullet2': "Automated consistency checks: missing fields, line-sum mismatches and anomaly detection",
+    'projects.invoicellmanalyzer.bullet3': "pgvector-powered supplier and expense category matching via Gemini embeddings",
+    'projects.invoicellmanalyzer.bullet4': "Human review workflow with status tracking (To review / Pending / Validated) and CSV export",
+    'projects.invoicellmanalyzer.bullet5': "Evaluation pipeline with ground-truth dataset for model and prompt comparison",
+
 } as const
 

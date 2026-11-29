@@ -179,5 +179,19 @@ export default {
     'projects.horizonspossibles.bullet3': "Page témoignages avec 13 vidéos de clients (familles et entrepreneurs)",
     'projects.horizonspossibles.bullet4': "Structure orientée conversion : CTA WhatsApp, quiz de qualification et tracking Google Analytics 4",
 
+    'projects.invoicellmanalyzer.description': "Analyseur de factures fournisseurs (FR/EN) combinant extraction Gemini, contrôles de cohérence et circuit de validation humaine, avec matching pgvector.",
+    'projects.invoicellmanalyzer.desktopdesc': "Dashboard factures affichant les documents importés par statut (Validée, À vérifier, En attente) avec les motifs de contrôle détectés automatiquement dans la colonne MOTIFS.",
+    'projects.invoicellmanalyzer.detaildesc': "Vue partagée montrant le document original face aux champs extraits par Gemini : fournisseur, N° TVA, SIRET, N° facture, date, montants et lignes de détail.",
+    'projects.invoicellmanalyzer.reviewdesc': "Formulaire de révision humaine signalant les anomalies détectées automatiquement — ici, un écart entre la somme des lignes et le total HT — permettant de corriger les données avant validation et export.",
+    'projects.invoicellmanalyzer.detailsdesc': `Développement d'un pipeline complet d'analyse de factures fournisseurs combinant un backend Python/FastAPI et un frontend Next.js.
+        Les factures importées (PDF, PNG, JPG) sont traitées par Gemini qui en extrait les champs structurés : identité fournisseur (nom, TVA, SIRET), métadonnées facture (numéro, date, échéance, devise) et lignes de détail.
+        Des contrôles de cohérence automatiques signalent les anomalies (champs manquants, écarts de somme), des embeddings Gemini couplés à pgvector assurent le matching fournisseur et catégorie de dépense, et un circuit de validation humaine permet de corriger les extractions avant export.
+        Le projet comprend également un pipeline d'évaluation avec dataset ground-truth pour la comparaison systématique de modèles et de prompts.`,
+    'projects.invoicellmanalyzer.bullet1': "Extraction Gemini LLM des champs fournisseur, métadonnées, montants et lignes depuis PDF/PNG/JPG",
+    'projects.invoicellmanalyzer.bullet2': "Contrôles de cohérence automatiques : champs manquants, écarts de somme et détection d'anomalies",
+    'projects.invoicellmanalyzer.bullet3': "Matching fournisseur et catégorie de dépense via embeddings Gemini et pgvector",
+    'projects.invoicellmanalyzer.bullet4': "Circuit de validation humaine avec suivi de statut (À vérifier / En attente / Validée) et export CSV",
+    'projects.invoicellmanalyzer.bullet5': "Pipeline d'évaluation avec dataset ground-truth pour comparaison de modèles et de prompts",
+
 } as const
 
