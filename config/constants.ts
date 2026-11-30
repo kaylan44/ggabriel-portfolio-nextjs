@@ -68,7 +68,8 @@ export type ValidSkills =
   | "Framer Motion"
   | "Shopify"
   | "Liquid"
-  | "ECharts";
+  | "ECharts"
+  | "RAG";
 
 export type ValidCategory =
   | "Full Stack"
@@ -79,7 +80,8 @@ export type ValidCategory =
   | "Mobile Dev"
   | "DevOps"
   | "Shopify"
-  | "Data Viz";
+  | "Data Viz"
+  | "AI";
 
 export type ValidExpType = "Personal" | "Professional";
 

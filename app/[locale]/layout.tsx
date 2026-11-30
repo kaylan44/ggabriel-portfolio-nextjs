@@ -29,7 +29,7 @@ interface RootLayoutProps {
 }
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteConfig.url),
+  metadataBase: new URL(process.env.NODE_ENV === "development" ? "http://localhost:3000" : siteConfig.url),
   title: {
     default: siteConfig.name,
     template: `%s`,
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
     icon: "/favicon.ico",
     shortcut: "/favicon.ico",
   },
-  manifest: `${siteConfig.url}/en/site.webmanifest`,
+  manifest: "/en/site.webmanifest",
   alternates: {
     canonical: siteConfig.url,
   },
