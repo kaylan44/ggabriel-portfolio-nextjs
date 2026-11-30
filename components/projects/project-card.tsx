@@ -6,7 +6,6 @@ import Link from "next/link";
 import { Icons } from "@/components/common/icons";
 import { useCurrentLocale } from "@/locales/client";
 import { Button } from "@/components/ui/button";
-import ChipContainer from "@/components/ui/chip-container";
 import { ProjectInterface } from "@/config/projects";
 
 interface ProjectCardProps {
@@ -17,7 +16,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
   const locale = useCurrentLocale();
   return (
     <div className="relative p-6 max-w-sm bg-background border border-border rounded-lg">
-      <div className="relative w-full h-[200px]">
+      <div className="relative w-full h-[160px] sm:h-[220px]">
         <Image
           className="rounded-lg border border-border object-cover"
           src={project.companyLogoImg}
@@ -32,8 +31,12 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         <p className="line-clamp-3 font-normal text-muted-foreground">
           {project.shortDescription}
         </p>
-        <div className="flex gap-2 flex-wrap">
-          <ChipContainer textArr={project.category} />
+        <div className="flex gap-2 overflow-x-auto flex-nowrap no-scrollbar">
+          {project.category.map((cat, i) => (
+            <div key={i} className="center relative shrink-0 inline-block select-none whitespace-nowrap rounded-md py-2 px-3 align-baseline font-sans text-xs font-bold leading-none text-primary border border-border bg-background">
+              {cat}
+            </div>
+          ))}
         </div>
         <Link href={`/${locale}/projects/${project.id}`}>
           <Button variant={"default"} className="mt-2">
