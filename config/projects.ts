@@ -505,5 +505,5 @@ export async function getProjects(): Promise<ProjectInterface[]> {
 
 export async function getFeaturedProjects(): Promise<ProjectInterface[]> {
   const projects = await getProjects();
-  return projects.slice(0, 3);
+  return projects.slice(0, 6);
 }

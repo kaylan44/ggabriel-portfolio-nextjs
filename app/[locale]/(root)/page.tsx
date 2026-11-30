@@ -167,6 +167,7 @@ export default async function IndexPage() {
               key={exp.id}
               delay={0.1 * (index + 1)}
               direction="up"
+              className={index >= 3 ? "hidden lg:block" : ""}
             >
               <ProjectCard project={exp} />
             </AnimatedSection>
