@@ -127,12 +127,7 @@ export default async function IndexPage() {
                 href={whatsappLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={cn(
-                  buttonVariants({
-                    variant: "default",
-                    size: "lg",
-                  })
-                )}
+                className={cn(buttonVariants({ variant: "outline", size: "lg" }))}
                 aria-label={`${i18n('common.contact')} ${personSchema.name} (WhatsApp)`}
               >
                 <Icons.whatsapp className="w-4 h-4 mr-2" /> {i18n('common.contact')}
