@@ -170,7 +170,7 @@ export async function createProjects(): Promise<ProjectInterface[]> {
         techStack: ["Next.js", "React", "Typescript", "Three.js", "WebGL", "Tailwind CSS"],
         startDate: new Date("2026-12-17"),
         endDate: new Date("2026-12-17"),
-        companyLogoImg: modularApartmentHero,
+        companyLogoImg: modularApartmentNightIsland,
         pagesInfoArr: [
           {
             title: "3D Configurator",
