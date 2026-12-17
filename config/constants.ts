@@ -20,6 +20,8 @@ export type ValidSkills =
   | "Bootstrap"
   | "Google Auth"
   | "MySQL"
+  | "SQL"
+  | "Claude Code"
   | "Java"
   | "Databricks"
   | "Python"

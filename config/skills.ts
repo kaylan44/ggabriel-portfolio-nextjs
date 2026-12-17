@@ -33,10 +33,10 @@ export async function createSkills() {
         icon: Icons.nodejs,
       },
       {
-        name: "MongoDB",
-        description: i18n('skills.mongodb.description'),
-        rating: 4,
-        icon: Icons.mongodb,
+        name: "SQL",
+        description: i18n('skills.sql.description'),
+        rating: 5,
+        icon: Icons.sql,
       },
       {
         name: "Typescript",
@@ -45,10 +45,10 @@ export async function createSkills() {
         icon: Icons.typescript,
       },
       {
-        name: "Javascript",
-        description: i18n('skills.javascript.description'),
-        rating: 4,
-        icon: Icons.javascript,
+        name: "Claude Code",
+        description: i18n('skills.claudecode.description'),
+        rating: 5,
+        icon: Icons.claudecode,
       },
       {
         name: "HTML 5",
@@ -103,6 +103,18 @@ export async function createSkills() {
         description: i18n('skills.mysql.description'),
         rating: 3,
         icon: Icons.mysql,
+      },
+      {
+        name: "MongoDB",
+        description: i18n('skills.mongodb.description'),
+        rating: 4,
+        icon: Icons.mongodb,
+      },
+      {
+        name: "Javascript",
+        description: i18n('skills.javascript.description'),
+        rating: 4,
+        icon: Icons.javascript,
       },
       {
         name: "Prometheus",

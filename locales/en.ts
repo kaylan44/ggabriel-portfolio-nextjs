@@ -66,6 +66,8 @@ export default {
     'skills.azurecloud.description': "Use Microsoft Azure to build and deploy scalable, reliable, and secure applications.",
     'skills.bootstrap.description': "Quickly create responsive and appealing web designs using a popular CSS framework.",
     'skills.mysql.description': "Manage and organize relational databases efficiently for data-driven applications.",
+    'skills.sql.description': "Query, model and optimise relational databases with SQL to power data-driven applications.",
+    'skills.claudecode.description': "Speed up development with an agentic AI coding assistant, from exploring codebases to shipping changes.",
     'skills.prometheus.description': "Monitoring and alerting system that provides real-time insights into system performance.",
     'skills.grafana.description': "Visualize, monitor, and analyse data from diverse sources through fully customizable dashboards.",
     'skills.kubernetes.description': "Automates deployment, scaling, and management of containerized applications.",
