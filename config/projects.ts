@@ -1,5 +1,9 @@
 import { getI18n } from "@/locales/server";
 import { ValidCategory, ValidExpType, ValidSkills } from "./constants";
+import modularApartmentHero from "@/public/projects/modular-apartment-3d/modular-apartment-3d-hero.png";
+import modularApartmentNightIsland from "@/public/projects/modular-apartment-3d/modular-apartment-3d-night-island.png";
+import modularApartmentMobile from "@/public/projects/modular-apartment-3d/modular-apartment-3d-mobile.png";
+import modularApartmentMobilePanel from "@/public/projects/modular-apartment-3d/modular-apartment-3d-mobile-panel.png";
 import invoiceLlmHero from "@/public/projects/invoice-llm-analyzer/invoice-llm-hero.jpg";
 import invoiceLlmDetailView from "@/public/projects/invoice-llm-analyzer/invoice-llm-detail-view.jpg";
 import invoiceLlmValidation from "@/public/projects/invoice-llm-analyzer/invoice-llm-validation.jpg";
@@ -153,6 +157,47 @@ export async function createProjects(): Promise<ProjectInterface[]> {
 
   return (
     [
+      {
+        id: "modular-apartment-3d",
+        companyName: "Modular Apartment 3D",
+        type: "Personal",
+        category: ["Frontend", "UI/UX", "Three.js"],
+        shortDescription:
+          i18n('projects.modularapartment3d.description'),
+        websiteLink:
+          "https://modular-apartment-3d.vercel.app/",
+        githubLink: "https://github.com/kaylan44/modular-apartment-3d",
+        techStack: ["Next.js", "React", "Typescript", "Three.js", "WebGL", "Tailwind CSS"],
+        startDate: new Date("2026-12-17"),
+        endDate: new Date("2026-12-17"),
+        companyLogoImg: modularApartmentHero,
+        pagesInfoArr: [
+          {
+            title: "3D Configurator",
+            description:
+              i18n('projects.modularapartment3d.tab1desc'),
+            imgArr: [modularApartmentHero, modularApartmentNightIsland],
+          },
+          {
+            title: "Mobile",
+            description:
+              i18n('projects.modularapartment3d.tab2desc'),
+            imgArr: [modularApartmentMobile, modularApartmentMobilePanel],
+          },
+        ],
+        descriptionDetails: {
+          paragraphs: [
+            i18n('projects.modularapartment3d.detailsdesc'),
+          ],
+          bullets: [
+            i18n('projects.modularapartment3d.bullet1'),
+            i18n('projects.modularapartment3d.bullet2'),
+            i18n('projects.modularapartment3d.bullet3'),
+            i18n('projects.modularapartment3d.bullet4'),
+            i18n('projects.modularapartment3d.bullet5'),
+          ],
+        },
+      },
       {
         id: "invoice-llm-analyzer",
         companyName: "Invoice LLM Analyzer",

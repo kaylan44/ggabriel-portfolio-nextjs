@@ -81,7 +81,8 @@ export type ValidCategory =
   | "DevOps"
   | "Shopify"
   | "Data Viz"
-  | "AI";
+  | "AI"
+  | "Three.js";
 
 export type ValidExpType = "Personal" | "Professional";
 
