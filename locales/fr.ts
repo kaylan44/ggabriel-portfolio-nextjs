@@ -67,6 +67,8 @@ export default {
     'skills.azurecloud.description': "Utiliser le Cloud Azure pour créer et déployer des applications évolutives, fiables et sécurisées.",
     'skills.bootstrap.description': "Créer rapidement des designs web responsives et attrayants avec un framework CSS populaire.",
     'skills.mysql.description': "Gérer et organiser des bases de données relationnelles efficacement pour alimenter des applications orientées données.",
+    'skills.sql.description': "Interroger, modéliser et optimiser des bases de données relationnelles en SQL pour alimenter des applications orientées données.",
+    'skills.claudecode.description': "Accélérer le développement avec un assistant de code IA agentique, de l'exploration du code jusqu'à la livraison des changements.",
     'skills.prometheus.description': "Surveiller et alerter afin de fournir des informations en temps réel sur les performances du système.",
     'skills.grafana.description': "Visualiser, surveiller et analyser des données provenant de sources variées grâce à des tableaux de bord personnalisables.",
     'skills.kubernetes.description': "Automatiser le déploiement, la mise à l’échelle et la gestion des applications conteneurisées.",
