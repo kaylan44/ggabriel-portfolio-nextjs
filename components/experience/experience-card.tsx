@@ -7,7 +7,7 @@ import React from "react";
 import { Icons } from "@/components/common/icons";
 import { Button } from "@/components/ui/button";
 import { ExperienceInterface } from "@/config/experience";
-import { useCurrentLocale } from "@/locales/client";
+import { useCurrentLocale, useI18n } from "@/locales/client";
 
 // Helper function to extract year from date
 const getYearFromDate = (date: Date): string => {
@@ -17,11 +17,12 @@ const getYearFromDate = (date: Date): string => {
 // Helper function to get duration text
 const getDurationText = (
   startDate: Date,
-  endDate: Date | "Present"
+  endDate: Date | "Present",
+  presentLabel: string = "Present"
 ): string => {
   const startYear = getYearFromDate(startDate);
   const endYear =
-    typeof endDate === "string" ? "Present" : getYearFromDate(endDate);
+    typeof endDate === "string" ? presentLabel : getYearFromDate(endDate);
   return `${startYear} - ${endYear}`;
 };
 
@@ -31,6 +32,7 @@ interface ExperienceCardProps {
 
 const ExperienceCard: React.FC<ExperienceCardProps> = ({ experience }) => {
   const locale = useCurrentLocale();
+  const t = useI18n();
   return (
     <div className="group relative overflow-hidden rounded-lg border bg-background p-4 sm:p-6 transition-all duration-300">
       <div className="flex items-start gap-3 sm:gap-4">
@@ -69,7 +71,7 @@ const ExperienceCard: React.FC<ExperienceCardProps> = ({ experience }) => {
             </div>
             <div className="flex items-center gap-2">
               <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-primary/10 text-primary border border-primary/20">
-                {getDurationText(experience.startDate, experience.endDate)}
+                {getDurationText(experience.startDate, experience.endDate, t("common.present"))}
               </span>
             </div>
           </div>
@@ -101,7 +103,7 @@ const ExperienceCard: React.FC<ExperienceCardProps> = ({ experience }) => {
           asChild
         >
           <Link href={`/${locale}/experience/${experience.id}`}>
-            View Details
+            {t('common.viewDetails')}
             <Icons.chevronRight className="ml-2 h-4 w-4" />
           </Link>
         </Button>

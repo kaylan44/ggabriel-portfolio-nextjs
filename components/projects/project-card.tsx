@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { Icons } from "@/components/common/icons";
-import { useCurrentLocale } from "@/locales/client";
+import { useCurrentLocale, useI18n } from "@/locales/client";
 import { Button } from "@/components/ui/button";
 import { ProjectInterface } from "@/config/projects";
 
@@ -14,13 +14,14 @@ interface ProjectCardProps {
 
 export default function ProjectCard({ project }: ProjectCardProps) {
   const locale = useCurrentLocale();
+  const t = useI18n();
   return (
     <div className="relative p-6 max-w-sm bg-background border border-border rounded-lg">
       <div className="relative w-full h-[160px] sm:h-[220px]">
         <Image
           className="rounded-lg border border-border object-cover object-top"
           src={project.companyLogoImg}
-          alt="img"
+          alt={project.companyName}
           fill
         />
       </div>
@@ -40,7 +41,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         </div>
         <Link href={`/${locale}/projects/${project.id}`}>
           <Button variant={"default"} className="mt-2">
-            Read more
+            {t('common.readMore')}
             <Icons.chevronRight className="w-4 ml-1" />
           </Button>
         </Link>

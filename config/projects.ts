@@ -389,6 +389,7 @@ export async function createProjects(): Promise<ProjectInterface[]> {
           i18n('projects.swanlessons.description'),
         websiteLink:
           "https://swanlessons.vercel.app/",
+        githubLink: "https://github.com/kaylan44/swan-teacher",
         techStack: ["React", "Next.js", "Tailwind CSS"],
         startDate: new Date("2026-04-01"),
         endDate: new Date("2026-04-15"),
@@ -423,11 +424,12 @@ export async function createProjects(): Promise<ProjectInterface[]> {
         id: "andromeda",
         companyName: "Andromeda Italian Restaurant",
         type: "Personal",
-        category: ["Mobile Dev", "Full Stack", "UI/UX"],
+        category: ["Mobile Dev", "UI/UX"],
         shortDescription:
           i18n('projects.andromeda.description'),
         websiteLink:
           "https://andromeda-italia.vercel.app/",
+        githubLink: "https://github.com/kaylan44/andromeda-italia",
         techStack: ["React", "Next.js", "Tailwind CSS"],
         startDate: new Date("2026-03-01"),
         endDate: new Date("2022-03-10"),

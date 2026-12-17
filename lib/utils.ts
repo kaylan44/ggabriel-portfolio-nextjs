@@ -14,9 +14,9 @@ export function formatDate(input: string | number): string {
   });
 }
 
-export function formatDateFromObj(input: Date): string {
+export function formatDateFromObj(input: Date, locale: string = "en"): string {
   const date = new Date(input);
-  return date.toLocaleDateString("en-US", {
+  return date.toLocaleDateString(locale === "fr" ? "fr-FR" : "en-US", {
     month: "long",
     day: "numeric",
     year: "numeric",

@@ -13,21 +13,26 @@ import { Button, buttonVariants } from "@/components/ui/button";
 import { getExperiences } from "@/config/experience";
 import { getPagesConfig } from "@/config/pages";
 import { siteConfig } from "@/config/site";
+import { githubProfileLink, linkedinProfileLink, whatsappLink } from "@/config/socials";
 import { getfeaturedSkills } from "@/config/skills";
 import { cn } from "@/lib/utils";
 import profileImg from "@/public/profile-img.png";
 import { getCurrentLocale, getI18n } from "@/locales/server";
-import { pagesConfigMetadata } from "@/config/page-metadata";
 import { getFeaturedProjects } from "@/config/projects";
 import ProjectCard from "@/components/projects/project-card";
 
-export const metadata: Metadata = {
-  title: `${pagesConfigMetadata.home.metadata.title} | ${pagesConfigMetadata.home.metadata.description}`,
-  description: `${pagesConfigMetadata.home.metadata.description} Showcase my skills and projects.`,
-  alternates: {
-    canonical: siteConfig.url,
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const i18n = await getI18n();
+  return {
+    title: {
+      absolute: `${siteConfig.authorName} | ${i18n('siteConfig.jobTitle')}`,
+    },
+    description: i18n('siteConfig.jobDescription'),
+    alternates: {
+      canonical: siteConfig.url,
+    },
+  };
+}
 
 export default async function IndexPage() {
 
@@ -116,20 +121,41 @@ export default async function IndexPage() {
             </p>
           </div>
 
-          <div className="flex flex-col mt-5 items-center justify-center sm:flex-row sm:space-x-4 gap-3">
+          <div className="flex flex-col mt-5 items-center justify-center sm:flex-row gap-3">
             <AnimatedText delay={0.8}>
               <Link
-                href={`/${locale}/resume`}
-                rel="noreferrer"
+                href={whatsappLink}
+                target="_blank"
+                rel="noopener noreferrer"
                 className={cn(
                   buttonVariants({
-                    variant: "outline",
+                    variant: "default",
                     size: "lg",
                   })
                 )}
-                aria-label={`Contact ${personSchema.name}`}
+                aria-label={`${i18n('common.contact')} ${personSchema.name} (WhatsApp)`}
               >
-                <Icons.contact className="w-4 h-4 mr-2" /> Contact
+                <Icons.whatsapp className="w-4 h-4 mr-2" /> {i18n('common.contact')}
+              </Link>
+            </AnimatedText>
+            <AnimatedText delay={0.9} className="flex gap-3">
+              <Link
+                href={githubProfileLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={cn(buttonVariants({ variant: "outline", size: "lg" }))}
+                aria-label="GitHub"
+              >
+                <Icons.gitHub className="w-4 h-4 mr-2" /> GitHub
+              </Link>
+              <Link
+                href={linkedinProfileLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={cn(buttonVariants({ variant: "outline", size: "lg" }))}
+                aria-label="LinkedIn"
+              >
+                <Icons.linkedin className="w-4 h-4 mr-2" /> LinkedIn
               </Link>
             </AnimatedText>
           </div>
@@ -174,15 +200,15 @@ export default async function IndexPage() {
           ))}
         </div>
         <AnimatedText delay={0.4} className="flex justify-center">
-          <Link href="/projects">
+          <Link href={`/${locale}/projects`}>
             <Button variant={"outline"} className="rounded-xl">
-              <Icons.chevronDown className="mr-2 h-4 w-4" /> View All
+              <Icons.chevronDown className="mr-2 h-4 w-4" /> {i18n('common.viewAll')}
             </Button>
           </Link>
         </AnimatedText>
         {<div className="mx-auto text-center md:max-w-[58rem]">
           <p className="leading-normal text-muted-foreground sm:text-lg sm:leading-7">
-            See all the relevant experiences.
+            {i18n('common.projectsSeeAll')}
           </p>
         </div>}
       </AnimatedSection>
@@ -223,7 +249,7 @@ export default async function IndexPage() {
         <AnimatedText delay={0.4} className="flex justify-center">
           <Link href={`/${locale}/experience`}>
             <Button variant={"outline"} className="rounded-xl">
-              <Icons.chevronDown className="mr-2 h-4 w-4" /> View All
+              <Icons.chevronDown className="mr-2 h-4 w-4" /> {i18n('common.viewAll')}
             </Button>
           </Link>
         </AnimatedText>
@@ -254,7 +280,7 @@ export default async function IndexPage() {
         <AnimatedText delay={0.4} className="flex justify-center">
           <Link href={`/${locale}/skills`}>
             <Button variant={"outline"} className="rounded-xl">
-              <Icons.chevronDown className="mr-2 h-4 w-4" /> View All
+              <Icons.chevronDown className="mr-2 h-4 w-4" /> {i18n('common.viewAll')}
             </Button>
           </Link>
         </AnimatedText>

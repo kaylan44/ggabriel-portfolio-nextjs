@@ -10,7 +10,7 @@ import * as React from "react";
 import { Icons } from "@/components/common/icons";
 import { siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
-import { useCurrentLocale } from "@/locales/client";
+import { useCurrentLocale, useI18n } from "@/locales/client";
 
 const MobileNav = dynamic(() =>
   import("@/components/common/mobile-nav").then((mod) => ({ default: mod.MobileNav }))
@@ -46,6 +46,7 @@ export function MainNav({ items, children }: MainNavProps) {
   const [showMobileMenu, setShowMobileMenu] = React.useState<boolean>(false);
   const pathname = usePathname();
   const locale = useCurrentLocale();
+  const t = useI18n();
 
   React.useEffect(() => {
     setShowMobileMenu(false);
@@ -99,7 +100,7 @@ export function MainNav({ items, children }: MainNavProps) {
         whileTap={{ scale: 0.95 }}
       >
         {showMobileMenu ? <Icons.close /> : <Icons.menu />}
-        <span className="font-bold">Menu</span>
+        <span className="font-bold">{t('common.menu')}</span>
       </motion.button>
       {showMobileMenu && items && (
         <MobileNav items={items}>{children}</MobileNav>

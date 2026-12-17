@@ -4,7 +4,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 
 import { AnimatedSection } from "@/components/common/animated-section";
-import { getCurrentLocale } from "@/locales/server";
+import { getCurrentLocale, getI18n } from "@/locales/server";
 import { ClientPageWrapper } from "@/components/common/client-page-wrapper";
 import { Icons } from "@/components/common/icons";
 import { Button } from "@/components/ui/button";
@@ -28,29 +28,31 @@ const getYearFromDate = (date: Date): string => {
 // Helper function to get duration text
 const getDurationText = (
   startDate: Date,
-  endDate: Date | "Present"
+  endDate: Date | "Present",
+  presentLabel: string = "Present"
 ): string => {
   const startYear = getYearFromDate(startDate);
   const endYear =
-    typeof endDate === "string" ? "Present" : getYearFromDate(endDate);
+    typeof endDate === "string" ? presentLabel : getYearFromDate(endDate);
   return `${startYear} - ${endYear}`;
 };
 
 export async function generateMetadata({
   params,
 }: ExperienceDetailPageProps): Promise<Metadata> {
+  const t = await getI18n();
   const experiences = await getExperiences();
   const experience = experiences.find((c) => c.id === params.expId);
 
   if (!experience) {
     return {
-      title: "Experience Not Found",
+      title: t('common.experienceNotFound'),
     };
   }
 
   return {
-    title: `${experience.position} at ${experience.company} | Experience`,
-    description: `Detailed information about my role as ${experience.position} at ${experience.company}.`,
+    title: `${experience.position} – ${experience.company}`,
+    description: `${experience.position} ${t('common.at')} ${experience.company}.`,
     alternates: {
       canonical: `${siteConfig.url}/experience/${params.expId}`,
     },
@@ -61,6 +63,7 @@ export default async function ExperienceDetailPage({
   params,
 }: ExperienceDetailPageProps) {
   const locale = await getCurrentLocale();
+  const t = await getI18n();
   const experiences = await getExperiences();
   const experience = experiences.find((c) => c.id === params.expId);
 
@@ -71,12 +74,12 @@ export default async function ExperienceDetailPage({
   const tabItems = [
     {
       value: "summary",
-      label: "Summary",
+      label: t('common.summary'),
       content: (
         <AnimatedSection delay={0.3}>
           <div>
             <h3 className="font-semibold mb-4 text-sm uppercase tracking-wide text-muted-foreground">
-              Role Summary
+              {t('common.roleSummary')}
             </h3>
             <ul className="space-y-3">
               {experience.description.map((desc, idx) => (
@@ -119,17 +122,16 @@ export default async function ExperienceDetailPage({
     // },
     {
       value: "skills",
-      label: "Skills",
+      label: t('common.skills'),
       content: (
         <AnimatedSection delay={0.3}>
           <div>
             <h3 className="font-semibold mb-4 text-sm uppercase tracking-wide text-muted-foreground">
-              Technologies & Skills
+              {t('common.techAndSkills')}
             </h3>
             <ChipContainer textArr={experience.skills} />
             <p className="mt-4 text-sm text-muted-foreground">
-              These are the primary technologies and skills utilized during my
-              time at {experience.company}.
+              {t('common.techAndSkillsDesc')} {experience.company}.
             </p>
           </div>
         </AnimatedSection>
@@ -144,7 +146,7 @@ export default async function ExperienceDetailPage({
           <Button variant="ghost" size="sm" className="mb-4" asChild>
             <Link href={`/${locale}/experience`}>
               <Icons.chevronLeft className="mr-2 h-4 w-4" />
-              Back to Experience
+              {t('common.backToExperience')}
             </Link>
           </Button>
         </AnimatedSection>
@@ -194,7 +196,8 @@ export default async function ExperienceDetailPage({
                     <span className="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-primary/10 text-primary border border-primary/20">
                       {getDurationText(
                         experience.startDate,
-                        experience.endDate
+                        experience.endDate,
+                        t('common.present')
                       )}
                     </span>
                   </div>
@@ -212,7 +215,7 @@ export default async function ExperienceDetailPage({
           <Button variant="outline" asChild>
             <Link href={`/${locale}/experience`}>
               <Icons.chevronLeft className="mr-2 h-4 w-4" />
-              View All Experience
+              {t('common.viewAllExperience')}
             </Link>
           </Button>
         </AnimatedSection>
