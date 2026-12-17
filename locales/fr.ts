@@ -124,7 +124,24 @@ export default {
     'projects.personal': "Personnel",
     'projects.professional': "Professionnel",
 
-    'projects.andromeda.description': "Site vitrine premium pour un restaurant italien, conçu et développé avec React et Next.js.",
+    // Project page tab titles
+    'projects.tabs.configurator3d': "Configurateur 3D",
+    'projects.tabs.mobile': "Mobile",
+    'projects.tabs.invoiceDashboard': "Tableau de bord des factures",
+    'projects.tabs.invoiceDetail': "Détail d'une facture",
+    'projects.tabs.humanReview': "Revue humaine",
+    'projects.tabs.homepage': "Page d'accueil",
+    'projects.tabs.testimonials': "Témoignages",
+    'projects.tabs.countryPages': "Pages pays",
+    'projects.tabs.appOverview': "Aperçu de l'app",
+    'projects.tabs.vocabularyArticles': "Vocabulaire & articles",
+    'projects.tabs.statsMessaging': "Statistiques & messagerie",
+    'projects.tabs.dashboardOverview': "Aperçu du tableau de bord",
+    'projects.tabs.mapView': "Vue cartographique",
+    'projects.tabs.desktopOverview': "Aperçu desktop",
+    'projects.tabs.mobileOverview': "Aperçu mobile",
+
+    'projects.andromeda.description': "Site vitrine sombre et cinématographique pour un restaurant italien.",
 
     'projects.andromeda.desktopdesc': "Aperçu de la version desktop du site mettant en avant un design sombre élégant, des visuels immersifs et une présentation soignée de l’univers et de la carte du restaurant.",
 
@@ -138,9 +155,8 @@ export default {
     'projects.andromeda.bullet2': "Hero immersif avec typographie marquante et visuels cinématographiques",
     'projects.andromeda.bullet3': "Design responsive optimisé pour tous les appareils",
     'projects.andromeda.bullet4': "Développement moderne avec React et Next.js",
-    'projects.andromeda.bullet5': "Navigation fluide mettant en valeur l’univers et l’expérience du restaurant",
 
-    'projects.balijewelry.description': "Boutique en ligne Shopify vendant des bijoux artisanaux en argent et en or.",
+    'projects.balijewelry.description': "Boutique Shopify de bijoux artisanaux en argent et en or.",
     'projects.balijewelry.desktopdesc': "Aperçu du site sur ordinateur, mettant en avant un design épuré et élégant qui valorise les produits de bijouterie, avec une navigation intuitive et une expérience d'achat fluide.",
     'projects.balijewelry.mobiledesc': "Aperçu du site sur mobile, mettant en avant un design responsive qui s'adapte aux écrans plus petits tout en conservant une bonne ergonomie et un attrait visuel.",
     'projects.balijewelry.detailsdesc': `Développement d'une boutique en ligne de bijoux faits main construite sur Shopify, avec une approche mobile-first et orientée conversion.
@@ -163,7 +179,7 @@ export default {
     'projects.nextdashboard.bullet4': "Récupération des données côté serveur avec Next.js",
     'projects.nextdashboard.bullet5': "Interface responsive optimisée pour ordinateur et mobile, construite avec l’architecture moderne de Next.js",
 
-    'projects.swanlessons.description': "Landing page de cours de langues en ligne pour une enseignante certifiée de français et d’anglais.",
+    'projects.swanlessons.description': "Landing page pour une professeure de français et d’anglais en ligne.",
     'projects.swanlessons.desktopdesc': "Aperçu desktop mettant en avant un hero chaleureux orienté conversion, des sections de service claires, des témoignages et des CTA WhatsApp efficaces.",
     'projects.swanlessons.mobiledesc': "Aperçu mobile illustrant une mise en page responsive, une typographie lisible et un accès rapide à la réservation d’un cours d’essai.",
     'projects.swanlessons.detailsdesc': `Conception et développement d’un site vitrine bilingue pensé pour présenter clairement l’offre et convertir les visiteurs en demandes de cours d’essai.
@@ -173,8 +189,9 @@ export default {
     'projects.swanlessons.bullet2': "Positionnement bilingue et contenus adaptés aux apprenants français/anglais",
     'projects.swanlessons.bullet3': "Intégration d’éléments de réassurance : certifications, avis clients et tarification claire",
     'projects.swanlessons.bullet4': "Interface responsive développée avec React, Next.js et Tailwind CSS",
+    'projects.swanlessons.bullet5': "Contenu géré par l’enseignante elle-même via un CMS Sanity intégré (tarifs, avis, photos)",
 
-    'projects.vocabio.description': "Application mobile de quiz de vocabulaire (espagnol & indonésien) avec messagerie temps réel, statistiques détaillées et articles espagnols, focus sur l'architecture backend.",
+    'projects.vocabio.description': "App mobile de quiz de vocabulaire, avec messagerie temps réel et statistiques.",
     'projects.vocabio.desktopdesc': "Écran de connexion, accueil avec modes quiz bidirectionnels (Français→Espagnol / Espagnol→Français), et question de quiz en cours avec 4 choix taggés par catégorie grammaticale et niveau CECRL.",
     'projects.vocabio.mobiledesc': "Sélection de langue, navigateur de vocabulaire par catégorie, et lecteur d'articles Easy-Spanish avec traduction au tap sur les expressions soulignées.",
     'projects.vocabio.articlesdesc': "Écran compte avec statistiques de quiz détaillées (par sens, catégorie et niveau CECRL, mots les plus ratés), et interface de messagerie 1:1 temps réel.",
@@ -188,7 +205,7 @@ export default {
     'projects.vocabio.bullet3': "Suivi de maîtrise par mot et par direction (nouveau → vu → maîtrisé) calculé côté serveur",
     'projects.vocabio.bullet4': "JWT via Supabase Auth (Google SSO), vérification côté serveur sans appel réseau par requête",
     'projects.vocabio.bullet5': "Articles Easy-Spanish synchronisés depuis WordPress avec audio MP3 et traduction au tap",
-    'projects.dataviz.description': "Plateforme interactive de visualisation de données pour l'analyse des marchés énergétiques, développée avec Vue.js et ECharts.",
+    'projects.dataviz.description': "Dashboard interactif des marchés de l'énergie, en Vue.js et ECharts.",
     'projects.dataviz.desktopdesc': "Aperçu desktop présentant le tableau de bord principal avec suivi de portefeuille, graphiques de matières premières et indicateurs de performance clés.",
     'projects.dataviz.mapdesc': "Vue cartographique permettant une analyse spatiale de la distribution des données énergétiques et des insights de marché régionaux.",
     'projects.dataviz.detailsdesc': `Développement d'une plateforme interactive de visualisation de données orientée vers l'analyse des marchés énergétiques.
@@ -199,11 +216,10 @@ export default {
     'projects.dataviz.bullet3': "Suivi des performances de portefeuille et monitoring des prix des matières premières",
     'projects.dataviz.bullet4': "Architecture single-page responsive développée avec Vue.js",
 
-    'projects.horizonspossibles.description': "Site de coaching en expatriation aidant les familles et entrepreneurs francophones à construire une vie à l'étranger, développé avec Next.js.",
+    'projects.horizonspossibles.description': "Site de coaching en expatriation pour familles et entrepreneurs francophones.",
     'projects.horizonspossibles.desktopdesc': "Hero de la page d'accueil présentant la proposition de valeur avec un fond immersif plein écran, des boutons CTA clairs et une navigation épurée ciblant entrepreneurs et familles.",
     'projects.horizonspossibles.temoignagesdesc': "Page témoignages présentant 13 avis vidéo de vrais clients (familles, entrepreneurs et futurs expatriés) dans une grille sombre épurée.",
     'projects.horizonspossibles.paysdesc': "Pages pays dédiées (Thaïlande, Mexique, Bali, Vietnam…) avec hero immersif, données clés (langue, monnaie, décalage horaire, vol), profils cibles, points forts et vigilances.",
-    'projects.horizonspossibles.mobiledesc': "Vues optimisées mobile de la page d'accueil, de la grille témoignages et des pages pays, avec une mise en page entièrement responsive adaptée aux petits écrans.",
     'projects.horizonspossibles.detailsdesc': `Conception et développement d'un site de coaching orienté conversion pour Grégory, expert en expatriation accompagnant les familles et entrepreneurs francophones dans leur installation à l'étranger.
         Le site est construit autour de deux parcours d'accompagnement (entrepreneurs et familles), 9 pages pays détaillées, une page de 13 témoignages vidéo, un quiz interactif et un CTA WhatsApp.
         Le site offre un rendu haut de gamme tout en respectant la direction artistique du client, en cohérence avec sa présence sur ses réseaux sociaux.`,
@@ -212,7 +228,7 @@ export default {
     'projects.horizonspossibles.bullet3': "Page témoignages avec 13 vidéos de clients (familles et entrepreneurs)",
     'projects.horizonspossibles.bullet4': "Structure orientée conversion : CTA WhatsApp, quiz de qualification et tracking Google Analytics 4",
 
-    'projects.modularapartment3d.description': "Configurateur 3D interactif d'un appartement scandinave de 40 m², entièrement construit en Three.js natif, sans modèle 3D importé.",
+    'projects.modularapartment3d.description': "Configurateur 3D d'appartement en Three.js natif, sans modèle importé.",
     'projects.modularapartment3d.tab1desc': "Personnalisation en temps réel : cuisine murale, en îlot ou absente, lit classique ou escamotable, mobilier activable, matériaux du sol et de la cuisine, passage jour/nuit.",
     'projects.modularapartment3d.tab2desc': "Interface responsive avec panneau coulissant et contrôles tactiles (orbite, zoom, pan).",
     'projects.modularapartment3d.detailsdesc': `Développement d'un configurateur 3D d'appartement en Next.js et Three.js natif, sans React Three Fiber. Chaque mur, meuble et coussin est généré par le code. React gère l'état de la configuration, et la scène Three.js est une classe TypeScript indépendante qui ne met à jour que ce qui change.`,
@@ -222,7 +238,7 @@ export default {
     'projects.modularapartment3d.bullet4': "Géométries et matériaux partagés, sans recompilation de shaders pendant l'utilisation",
     'projects.modularapartment3d.bullet5': "Libération complète des ressources WebGL au démontage",
 
-    'projects.invoicellmanalyzer.description': "Analyseur de factures fournisseurs (FR/EN) combinant extraction Gemini, contrôles de cohérence et circuit de validation humaine, avec matching pgvector.",
+    'projects.invoicellmanalyzer.description': "Extraction de factures par IA (Gemini), contrôles automatiques et revue humaine.",
     'projects.invoicellmanalyzer.desktopdesc': "Dashboard factures affichant les documents importés par statut (Validée, À vérifier, En attente) avec les motifs de contrôle détectés automatiquement dans la colonne MOTIFS.",
     'projects.invoicellmanalyzer.detaildesc': "Vue partagée montrant le document original face aux champs extraits par Gemini : fournisseur, N° TVA, SIRET, N° facture, date, montants et lignes de détail.",
     'projects.invoicellmanalyzer.reviewdesc': "Formulaire de révision humaine signalant les anomalies détectées automatiquement — ici, un écart entre la somme des lignes et le total HT — permettant de corriger les données avant validation et export.",

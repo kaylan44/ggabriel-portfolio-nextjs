@@ -102,14 +102,14 @@ export default async function Project({ params }: ProjectPageProps) {
           {t('common.link')}
         </h2>
         {/* {<project.descriptionComponent />} */}
-        <h3 className="flex items-center font-heading text-xl leading-tight lg:text-xl mt-3">
+        <p className="mt-3 text-lg font-medium break-all">
           <Link className="text-blue-600 hover:text-blue-800 underline"
             target="_blank"
             rel="noopener noreferrer"
             href={project.websiteLink}>
-            {project.websiteLink}
+            {project.websiteLink.replace(/^https?:\/\//, "").replace(/\/$/, "")}
           </Link>
-        </h3>
+        </p>
       </div>
 
       <div className="mb-7 ">

@@ -66,6 +66,7 @@ export type ValidSkills =
   | "Velocity"
   | "Project Management"
   | "Framer Motion"
+  | "Sanity"
   | "Shopify"
   | "Liquid"
   | "ECharts"

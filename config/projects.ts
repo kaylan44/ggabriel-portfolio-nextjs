@@ -175,13 +175,13 @@ export async function createProjects(): Promise<ProjectInterface[]> {
         companyLogoImg: modularApartmentNightIsland,
         pagesInfoArr: [
           {
-            title: "3D Configurator",
+            title: i18n('projects.tabs.configurator3d'),
             description:
               i18n('projects.modularapartment3d.tab1desc'),
             imgArr: [modularApartmentHero],
           },
           {
-            title: "Mobile",
+            title: i18n('projects.tabs.mobile'),
             description:
               i18n('projects.modularapartment3d.tab2desc'),
             imgArr: [modularApartmentMobile, modularApartmentMobilePanel],
@@ -217,19 +217,19 @@ export async function createProjects(): Promise<ProjectInterface[]> {
         companyLogoImg: invoiceLlmHero,
         pagesInfoArr: [
           {
-            title: "Invoice Dashboard",
+            title: i18n('projects.tabs.invoiceDashboard'),
             description:
               i18n('projects.invoicellmanalyzer.desktopdesc'),
             imgArr: [invoiceLlmHero],
           },
           {
-            title: "Invoice Detail",
+            title: i18n('projects.tabs.invoiceDetail'),
             description:
               i18n('projects.invoicellmanalyzer.detaildesc'),
             imgArr: [invoiceLlmDetailView],
           },
           {
-            title: "Human Review",
+            title: i18n('projects.tabs.humanReview'),
             description:
               i18n('projects.invoicellmanalyzer.reviewdesc'),
             imgArr: [invoiceLlmValidation],
@@ -263,19 +263,19 @@ export async function createProjects(): Promise<ProjectInterface[]> {
         companyLogoImg: horizonsCover,
         pagesInfoArr: [
           {
-            title: "Homepage",
+            title: i18n('projects.tabs.homepage'),
             description:
               i18n('projects.horizonspossibles.desktopdesc'),
             imgArr: [horizonsHomepage],
           },
           {
-            title: "Témoignages",
+            title: i18n('projects.tabs.testimonials'),
             description:
               i18n('projects.horizonspossibles.temoignagesdesc'),
             imgArr: [horizonsTemoignages],
           },
           {
-            title: "Pages Pays",
+            title: i18n('projects.tabs.countryPages'),
             description:
               i18n('projects.horizonspossibles.paysdesc'),
             imgArr: [horizonsPaysHero],
@@ -309,19 +309,19 @@ export async function createProjects(): Promise<ProjectInterface[]> {
         companyLogoImg: vocabioOverview,
         pagesInfoArr: [
           {
-            title: "App Overview",
+            title: i18n('projects.tabs.appOverview'),
             description:
               i18n('projects.vocabio.desktopdesc'),
             imgArr: [vocabioOverview],
           },
           {
-            title: "Vocabulary & Articles",
+            title: i18n('projects.tabs.vocabularyArticles'),
             description:
               i18n('projects.vocabio.mobiledesc'),
             imgArr: [vocabioFeatures],
           },
           {
-            title: "Stats & Messaging",
+            title: i18n('projects.tabs.statsMessaging'),
             description:
               i18n('projects.vocabio.articlesdesc'),
             imgArr: [vocabioStats],
@@ -356,13 +356,13 @@ export async function createProjects(): Promise<ProjectInterface[]> {
         companyLogoImg: dataVizPortfolio,
         pagesInfoArr: [
           {
-            title: "Dashboard Overview",
+            title: i18n('projects.tabs.dashboardOverview'),
             description:
               i18n('projects.dataviz.desktopdesc'),
             imgArr: [dataVizPortfolio, dataVizOilLng],
           },
           {
-            title: "Map View",
+            title: i18n('projects.tabs.mapView'),
             description:
               i18n('projects.dataviz.mapdesc'),
             imgArr: [dataVizMap],
@@ -390,19 +390,19 @@ export async function createProjects(): Promise<ProjectInterface[]> {
         websiteLink:
           "https://swanlessons.vercel.app/",
         githubLink: "https://github.com/kaylan44/swan-teacher",
-        techStack: ["React", "Next.js", "Tailwind CSS"],
+        techStack: ["React", "Next.js", "Tailwind CSS", "Framer Motion", "Sanity"],
         startDate: new Date("2026-04-01"),
         endDate: new Date("2026-04-15"),
         companyLogoImg: swanHomepage,
         pagesInfoArr: [
           {
-            title: "Desktop Overview",
+            title: i18n('projects.tabs.desktopOverview'),
             description:
               i18n('projects.swanlessons.desktopdesc'),
             imgArr: [swanDesktop1, swanDesktop2],
           },
           {
-            title: "Mobile Overview",
+            title: i18n('projects.tabs.mobileOverview'),
             description:
               i18n('projects.swanlessons.mobiledesc'),
             imgArr: [swanMobile],
@@ -416,7 +416,8 @@ export async function createProjects(): Promise<ProjectInterface[]> {
             i18n('projects.swanlessons.bullet1'),
             i18n('projects.swanlessons.bullet2'),
             i18n('projects.swanlessons.bullet3'),
-            i18n('projects.swanlessons.bullet4')
+            i18n('projects.swanlessons.bullet4'),
+            i18n('projects.swanlessons.bullet5'),
           ],
         },
       },
@@ -436,14 +437,14 @@ export async function createProjects(): Promise<ProjectInterface[]> {
         companyLogoImg: andromedaHomepage,
         pagesInfoArr: [
           {
-            title: "Desktop Overview",
+            title: i18n('projects.tabs.desktopOverview'),
             description:
               i18n('projects.andromeda.desktopdesc'),
             imgArr: [andromedaHomepage, andromedadesktop1, andromedadesktop2],
             videoSrc: "/projects/andromeda/andromeda-video-desktop.mp4",
           },
           {
-            title: "Mobile Overview",
+            title: i18n('projects.tabs.mobileOverview'),
             description:
               i18n('projects.andromeda.mobiledesc'),
             imgArr: [andromedamobilefolio],
@@ -466,7 +467,7 @@ export async function createProjects(): Promise<ProjectInterface[]> {
         id: "bali-jewelry",
         companyName: "Bali Jewelry",
         type: "Professional",
-        category: ["Mobile Dev", "Full Stack", "UI/UX", "Shopify"],
+        category: ["Shopify", "UI/UX", "Web Dev"],
         shortDescription:
           i18n('projects.balijewelry.description'),
         websiteLink:
@@ -477,14 +478,14 @@ export async function createProjects(): Promise<ProjectInterface[]> {
         companyLogoImg: balijewelryhome,
         pagesInfoArr: [
           {
-            title: "Desktop Overview",
+            title: i18n('projects.tabs.desktopOverview'),
             description:
               i18n('projects.balijewelry.desktopdesc'),
             imgArr: [],
             arcadeSrc: "https://demo.arcade.software/1m80zVyE9TuNDnaf6PcI?embed&embed_mobile=tab&embed_desktop=inline&show_copy_link=true",
           },
           {
-            title: "Mobile Overview",
+            title: i18n('projects.tabs.mobileOverview'),
             description:
               i18n('projects.balijewelry.mobiledesc'),
             imgArr: [],
