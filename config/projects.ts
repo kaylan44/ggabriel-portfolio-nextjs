@@ -35,6 +35,8 @@ import dataVizMap from "@/public/projects/data-viz/data-viz-map.png";
 interface PagesInfoInterface {
   title: string;
   imgArr: any[];
+  /** "phone": show imgArr side by side in smartphone frames (mobile screenshots). */
+  imgDisplay?: "phone";
   description?: string;
   arcadeLink?: string;
   arcadeSrc?: string;
@@ -176,13 +178,14 @@ export async function createProjects(): Promise<ProjectInterface[]> {
             title: "3D Configurator",
             description:
               i18n('projects.modularapartment3d.tab1desc'),
-            imgArr: [modularApartmentHero, modularApartmentNightIsland],
+            imgArr: [modularApartmentHero],
           },
           {
             title: "Mobile",
             description:
               i18n('projects.modularapartment3d.tab2desc'),
             imgArr: [modularApartmentMobile, modularApartmentMobilePanel],
+            imgDisplay: "phone",
           },
         ],
         descriptionDetails: {

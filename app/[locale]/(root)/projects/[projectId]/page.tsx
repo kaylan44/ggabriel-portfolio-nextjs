@@ -8,6 +8,7 @@ import ProjectDescription from "@/components/projects/project-description";
 import { buttonVariants } from "@/components/ui/button";
 import ChipContainer from "@/components/ui/chip-container";
 import CustomTooltip from "@/components/ui/custom-tooltip";
+import { PhoneGallery } from "@/components/ui/phone-frame";
 import { getProjects } from "@/config/projects";
 import { cn, formatDateFromObj } from "@/lib/utils";
 
@@ -122,17 +123,21 @@ export default async function Project({ params }: ProjectPageProps) {
               <p>{page.description}</p>
 
               {/* ------ Project images ------ */}
-              {page.imgArr.map((img, ind) => (
-                <Image
-                  src={img}
-                  key={ind}
-                  alt={img}
-                  width={720}
-                  height={405}
-                  className="my-4 rounded-md border bg-muted transition-colors"
-                  priority
-                />
-              ))}
+              {page.imgDisplay === "phone" ? (
+                <PhoneGallery images={page.imgArr} alt={page.title} />
+              ) : (
+                page.imgArr.map((img, ind) => (
+                  <Image
+                    src={img}
+                    key={ind}
+                    alt={img}
+                    width={720}
+                    height={405}
+                    className="my-4 rounded-md border bg-muted transition-colors"
+                    priority
+                  />
+                ))
+              )}
 
 
               {/* ------ Project videos ------ */}
