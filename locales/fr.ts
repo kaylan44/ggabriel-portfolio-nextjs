@@ -179,6 +179,16 @@ export default {
     'projects.horizonspossibles.bullet3': "Page témoignages avec 13 vidéos de clients (familles et entrepreneurs)",
     'projects.horizonspossibles.bullet4': "Structure orientée conversion : CTA WhatsApp, quiz de qualification et tracking Google Analytics 4",
 
+    'projects.modularapartment3d.description': "Configurateur 3D interactif d'un appartement scandinave de 40 m², entièrement construit en Three.js natif, sans modèle 3D importé.",
+    'projects.modularapartment3d.tab1desc': "Personnalisation en temps réel : cuisine murale, en îlot ou absente, lit classique ou escamotable, mobilier activable, matériaux du sol et de la cuisine, passage jour/nuit.",
+    'projects.modularapartment3d.tab2desc': "Interface responsive avec panneau coulissant et contrôles tactiles (orbite, zoom, pan).",
+    'projects.modularapartment3d.detailsdesc': `Développement d'un configurateur 3D d'appartement en Next.js et Three.js natif, sans React Three Fiber. Chaque mur, meuble et coussin est généré par le code. React gère l'état de la configuration, et la scène Three.js est une classe TypeScript indépendante qui ne met à jour que ce qui change.`,
+    'projects.modularapartment3d.bullet1': "Murs avec de vraies ouvertures (formes 2D extrudées)",
+    'projects.modularapartment3d.bullet2': "Lit escamotable animé autour d'une vraie charnière (pivot groups)",
+    'projects.modularapartment3d.bullet3': "Rendu à la demande, et ombres recalculées seulement quand un objet bouge",
+    'projects.modularapartment3d.bullet4': "Géométries et matériaux partagés, sans recompilation de shaders pendant l'utilisation",
+    'projects.modularapartment3d.bullet5': "Libération complète des ressources WebGL au démontage",
+
     'projects.invoicellmanalyzer.description': "Analyseur de factures fournisseurs (FR/EN) combinant extraction Gemini, contrôles de cohérence et circuit de validation humaine, avec matching pgvector.",
     'projects.invoicellmanalyzer.desktopdesc': "Dashboard factures affichant les documents importés par statut (Validée, À vérifier, En attente) avec les motifs de contrôle détectés automatiquement dans la colonne MOTIFS.",
     'projects.invoicellmanalyzer.detaildesc': "Vue partagée montrant le document original face aux champs extraits par Gemini : fournisseur, N° TVA, SIRET, N° facture, date, montants et lignes de détail.",

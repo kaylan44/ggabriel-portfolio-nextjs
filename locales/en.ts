@@ -181,6 +181,16 @@ export default {
     'projects.horizonspossibles.bullet3': "13-video testimonials page with client reviews from families and entrepreneurs",
     'projects.horizonspossibles.bullet4': "Conversion-focused structure: WhatsApp CTA, lead-qualifying quiz, and Google Analytics 4 tracking",
 
+    'projects.modularapartment3d.description': "Interactive 3D configurator for a 40 m² Scandinavian apartment, built entirely with native Three.js, with no imported 3D models.",
+    'projects.modularapartment3d.tab1desc': "Real-time customization: wall-mounted, island or no kitchen, classic or Murphy bed, furniture toggles, floor and kitchen materials, day/night switch.",
+    'projects.modularapartment3d.tab2desc': "Responsive interface with a collapsible bottom sheet and touch controls (orbit, zoom, pan).",
+    'projects.modularapartment3d.detailsdesc': `Development of a 3D apartment configurator with Next.js and native Three.js, without React Three Fiber. Every wall, piece of furniture and cushion is generated in code. React holds the configuration state, and the Three.js scene is a standalone TypeScript class that only updates what changed.`,
+    'projects.modularapartment3d.bullet1': "Walls with real openings (extruded 2D shapes)",
+    'projects.modularapartment3d.bullet2': "Murphy bed animated around a real hinge (pivot groups)",
+    'projects.modularapartment3d.bullet3': "On-demand rendering, with shadows re-rendered only when objects move",
+    'projects.modularapartment3d.bullet4': "Shared geometries and materials, with no shader recompiles at runtime",
+    'projects.modularapartment3d.bullet5': "Full WebGL resource cleanup on unmount",
+
     'projects.invoicellmanalyzer.description': "Full-stack invoice analyzer using Gemini LLM to extract, check and review supplier invoices (FR/EN), with pgvector supplier matching.",
     'projects.invoicellmanalyzer.desktopdesc': "Invoice dashboard showing uploaded documents grouped by status (Validated, To review, Pending) with consistency check flags automatically surfaced in the MOTIFS column.",
     'projects.invoicellmanalyzer.detaildesc': "Split view showing the original invoice document alongside Gemini-extracted fields: supplier identity (name, VAT, SIRET), invoice metadata, amounts and line items.",
