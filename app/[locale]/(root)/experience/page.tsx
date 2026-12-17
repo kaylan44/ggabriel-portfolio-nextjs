@@ -1,26 +1,23 @@
 import { Metadata } from "next";
 
+import { getI18n } from "@/locales/server";
+
 import PageContainer from "@/components/common/page-container";
 import Timeline from "@/components/experience/timeline";
 import { getExperiences } from "@/config/experience";
 import { siteConfig } from "@/config/site";
-import { pagesConfigMetadata } from "@/config/page-metadata";
 import { getPagesConfig } from "@/config/pages";
 
-export const metadata: Metadata = {
-  title: `${pagesConfigMetadata.experience.metadata.title} | Professional Experience Timeline`,
-  description: `${pagesConfigMetadata.experience.metadata.description} Explore my professional journey and career milestones in software development.`,
-  keywords: [
-    "experience timeline",
-    "professional experience",
-    "software developer experience",
-    "developer portfolio",
-    "work experience",
-  ],
-  alternates: {
-    canonical: `${siteConfig.url}/experience`,
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const i18n = await getI18n();
+  return {
+    title: i18n('experience.title'),
+    description: i18n('experience.metadata.description'),
+    alternates: {
+      canonical: `${siteConfig.url}/experience`,
+    },
+  };
+}
 
 export default async function ExperiencePage() {
   const [pagesConfig, experiences] = await Promise.all([

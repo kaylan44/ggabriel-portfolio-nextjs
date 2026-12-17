@@ -1,9 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
+import { Metadata } from "next";
 import { redirect } from "next/navigation";
 
 import { Icons } from "@/components/common/icons";
-import { getCurrentLocale } from "@/locales/server";
+import { getCurrentLocale, getI18n } from "@/locales/server";
 import ProjectDescription from "@/components/projects/project-description";
 import { buttonVariants } from "@/components/ui/button";
 import ChipContainer from "@/components/ui/chip-container";
@@ -18,12 +19,24 @@ interface ProjectPageProps {
   };
 }
 
+export async function generateMetadata({
+  params,
+}: ProjectPageProps): Promise<Metadata> {
+  const projects = await getProjects();
+  const project = projects.find((val) => val.id === params.projectId);
+  if (!project) return {};
+  return {
+    title: project.companyName,
+    description: project.shortDescription,
+  };
+}
 
 export default async function Project({ params }: ProjectPageProps) {
   const locale = await getCurrentLocale();
+  const t = await getI18n();
 
-  let projects = await getProjects();
-  let project = projects.find((val) => val.id === params.projectId);
+  const projects = await getProjects();
+  const project = projects.find((val) => val.id === params.projectId);
   if (!project) {
     redirect(`/${locale}/projects`);
   }
@@ -38,28 +51,28 @@ export default async function Project({ params }: ProjectPageProps) {
         )}
       >
         <Icons.chevronLeft className="mr-2 h-4 w-4" />
-        All Projects
+        {t('common.allProjects')}
       </Link>
       <div>
         <time
-          dateTime={Date.now().toString()}
+          dateTime={new Date(project.startDate).toISOString()}
           className="block text-sm text-muted-foreground"
         >
-          {formatDateFromObj(project.startDate)}
+          {formatDateFromObj(project.startDate, locale)}
         </time>
         <h1 className="flex items-center justify-between mt-2 font-heading text-4xl leading-tight lg:text-5xl">
           {project.companyName}
           <div className="flex items-center">
             {project.githubLink && (
-              <CustomTooltip text="Link to the source code.">
-                <Link href={project.githubLink} target="_blank">
+              <CustomTooltip text={t('common.sourceCodeTooltip')}>
+                <Link href={project.githubLink} target="_blank" rel="noopener noreferrer" aria-label={`${project.companyName} - GitHub`}>
                   <Icons.gitHub className="w-6 ml-4 text-muted-foreground hover:text-foreground" />
                 </Link>
               </CustomTooltip>
             )}
             {project.websiteLink && (
-              <CustomTooltip text="Please note that some project links may be temporarily unavailable.">
-                <Link href={project.websiteLink} target="_blank">
+              <CustomTooltip text={t('common.websiteTooltip')}>
+                <Link href={project.websiteLink} target="_blank" rel="noopener noreferrer" aria-label={`${project.companyName} - ${t('common.link')}`}>
                   <Icons.externalLink className="w-6 ml-4 text-muted-foreground hover:text-foreground " />
                 </Link>
               </CustomTooltip>
@@ -79,29 +92,29 @@ export default async function Project({ params }: ProjectPageProps) {
       />
       <div className="mb-7 ">
         <h2 className="inline-block font-heading text-3xl leading-tight lg:text-3xl mb-2">
-          Tech Stack
+          {t('common.techStack')}
         </h2>
         <ChipContainer textArr={project.techStack} />
       </div>
 
       <div className="mb-7 ">
         <h2 className="inline-block font-heading text-3xl leading-tight lg:text-3xl mb-2">
-          Link
+          {t('common.link')}
         </h2>
         {/* {<project.descriptionComponent />} */}
-        <h3 className="flex items-center font-heading text-xl leading-tight lg:text-xl mt-3">
+        <p className="mt-3 text-lg font-medium break-all">
           <Link className="text-blue-600 hover:text-blue-800 underline"
             target="_blank"
             rel="noopener noreferrer"
             href={project.websiteLink}>
-            {project.websiteLink}
+            {project.websiteLink.replace(/^https?:\/\//, "").replace(/\/$/, "")}
           </Link>
-        </h3>
+        </p>
       </div>
 
       <div className="mb-7 ">
         <h2 className="inline-block font-heading text-3xl leading-tight lg:text-3xl mb-2">
-          Description
+          {t('common.description')}
         </h2>
         {/* {<project.descriptionComponent />} */}
         <ProjectDescription
@@ -112,7 +125,7 @@ export default async function Project({ params }: ProjectPageProps) {
 
       <div className="mb-7 ">
         <h2 className="inline-block font-heading text-3xl leading-tight lg:text-3xl mb-3">
-          Page Info
+          {t('common.overview')}
         </h2>
         {project.pagesInfoArr.map((page, ind) => (
           <div key={ind}>
@@ -130,7 +143,7 @@ export default async function Project({ params }: ProjectPageProps) {
                   <Image
                     src={img}
                     key={ind}
-                    alt={img}
+                    alt={`${project.companyName} - ${page.title} ${ind + 1}`}
                     width={720}
                     height={405}
                     className="my-4 rounded-md border bg-muted transition-colors"
@@ -144,11 +157,11 @@ export default async function Project({ params }: ProjectPageProps) {
               {page.videoSrc && (
                 <div>
                   <h3 className="flex items-center font-heading text-xl leading-tight lg:text-xl mt-3">
-                    <Icons.video className="h-5 w-5 mr-2" /> Video
+                    <Icons.video className="h-5 w-5 mr-2" /> {t('common.video')}
                   </h3>
                   <video controls muted loop playsInline className="w-full h-auto">
                     <source src={page.videoSrc} type="video/mp4" />
-                    Your browser does not support the video tag.
+                    {t('common.videoUnsupported')}
                   </video>
                 </div>
               )}
@@ -159,7 +172,7 @@ export default async function Project({ params }: ProjectPageProps) {
                 <div style={{ position: 'relative', paddingBottom: 'calc(45.79861111111111% + 41px)', height: '0', width: '100%' }}>
                   <iframe
                     src={page.arcadeSrc}
-                    title="Desktop : BaliJewelry Overview"
+                    title={`${project.companyName} - ${page.title}`}
                     loading="lazy"
                     allowFullScreen
                     allow="clipboard-write"
@@ -207,7 +220,7 @@ export default async function Project({ params }: ProjectPageProps) {
           className={cn(buttonVariants({ variant: "ghost" }))}
         >
           <Icons.chevronLeft className="mr-2 h-4 w-4" />
-          All Projects
+          {t('common.allProjects')}
         </Link>
       </div>
     </article>

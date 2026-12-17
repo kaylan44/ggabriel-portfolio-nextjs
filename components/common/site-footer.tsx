@@ -15,6 +15,8 @@ export function SiteFooter({ className }: React.HTMLAttributes<HTMLElement>) {
             <Link
               href={item.link}
               target="_blank"
+              rel="noopener noreferrer"
+              aria-label={item.name}
               className={cn(
                 buttonVariants({
                   variant: "ghost",

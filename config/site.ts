@@ -1,9 +1,9 @@
 export const siteConfig = {
-  name: "Guillaume Gabriel | Developer Portfolio",
+  name: "Guillaume Gabriel | Full-Stack & DevOps Developer",
   authorName: "Guillaume Gabriel",
   username: "guillaumeGabriel",
   description:
-    "Guillaume Gabriel | Fullstack Developer — React, Next.js, DevOps. Web development projects and professional experience. Open to opportunities worldwide.",
+    "Guillaume Gabriel | Full-stack & DevOps Developer — Next.js, TypeScript, AI. Web development projects and professional experience. Open to opportunities worldwide.",
 //  jobTitle: "Full Stack Developer",
 //  jobDescription: "Développeur Fullstack passioné par le développement Web et le DevOps. Fort de mon expérience en entreprise je vous accompagne dans vos projets en France ou à l'international en React/NextJS ",
   url: "https://ggabriel-portfolio-nextjs.vercel.app",

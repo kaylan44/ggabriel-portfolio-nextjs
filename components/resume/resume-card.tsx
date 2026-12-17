@@ -5,11 +5,12 @@ import { Icons } from "@/components/common/icons";
 import { Button } from "@/components/ui/button";
 import { AnimatedSection } from "../common/animated-section";
 import profileImg from "@/public/profile-img.png";
-import { getI18n } from "@/locales/server";
+import { getCurrentLocale, getI18n } from "@/locales/server";
 
 export default async function ResumeCard() {
   // Translation
   const i18n = await getI18n()
+  const locale = await getCurrentLocale()
 
   return (
     <AnimatedSection>
@@ -45,7 +46,7 @@ export default async function ResumeCard() {
             className="rounded-lg w-full sm:w-auto"
             asChild
           >
-            <Link href="/resume.pdf" rel="noopener noreferrer" target="_blank">
+            <Link href={`/${locale}/resume.pdf`} rel="noopener noreferrer" target="_blank">
               {i18n('resume.download')}
               <Icons.download className="ml-2 h-4 w-4" />
             </Link>

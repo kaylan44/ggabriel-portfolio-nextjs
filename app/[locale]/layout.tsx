@@ -10,6 +10,7 @@ import { ThemeProvider } from "@/components/common/theme-provider";
 import { Toaster } from "@/components/ui/toaster";
 import { siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
+import { I18nProviderClient } from "@/locales/client";
 
 const fontSans = FontSans({
   subsets: ["latin"],
@@ -26,13 +27,14 @@ const fontHeading = localFont({
 
 interface RootLayoutProps {
   children: React.ReactNode;
+  params: { locale: string };
 }
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NODE_ENV === "development" ? "http://localhost:3000" : siteConfig.url),
   title: {
     default: siteConfig.name,
-    template: `%s`,
+    template: `%s | ${siteConfig.authorName}`,
   },
   description: siteConfig.description,
   keywords: siteConfig.keywords,
@@ -95,9 +97,9 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({ children }: RootLayoutProps) {
+export default function RootLayout({ children, params: { locale } }: RootLayoutProps) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang={locale} suppressHydrationWarning>
       <head />
       <body
         className={cn(
@@ -115,7 +117,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
             "dark"
           ]}
         >
-          {children}
+          <I18nProviderClient locale={locale}>{children}</I18nProviderClient>
           <Analytics />
           <Toaster />
         </ThemeProvider>

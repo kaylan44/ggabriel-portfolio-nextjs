@@ -1,4 +1,37 @@
 export default {
+
+    // Common UI labels
+    'common.contact': "Contact",
+    'common.viewAll': "View all",
+    'common.readMore': "Read more",
+    'common.viewDetails': "View details",
+    'common.present': "Present",
+    'common.allProjects': "All projects",
+    'common.techStack': "Tech stack",
+    'common.link': "Link",
+    'common.description': "Description",
+    'common.overview': "Overview",
+    'common.video': "Video",
+    'common.videoUnsupported': "Your browser does not support the video tag.",
+    'common.sourceCodeTooltip': "Source code on GitHub",
+    'common.websiteTooltip': "Live site (some project links may be temporarily unavailable)",
+    'common.summary': "Summary",
+    'common.skills': "Skills",
+    'common.roleSummary': "Role summary",
+    'common.techAndSkills': "Technologies & skills",
+    'common.techAndSkillsDesc': "The main technologies and skills I used during my time at",
+    'common.backToExperience': "Back to experience",
+    'common.viewAllExperience': "View all experience",
+    'common.menu': "Menu",
+    'common.toggleTheme': "Toggle theme",
+    'common.themeLight': "Light",
+    'common.themeDark': "Dark",
+    'common.themeSystem': "System",
+    'common.changeLanguage': "Switch to French",
+    'common.projectsSeeAll': "Browse all my personal and client projects.",
+    'common.experienceNotFound': "Experience not found",
+    'common.at': "at",
+
     'home.title': 'Home',
     'home.description': "Welcome to my portfolio website.",
     'home.metadata.description': "Guillaume Gabriel's portfolio website.",
@@ -30,10 +63,10 @@ export default {
     'skills.terraform.description': "Define and provision infrastructure using code in a consistent, automated, and cloud-agnostic way.",
     'skills.docker.description': "Package applications and their dependencies into lightweight containers so they run consistently across any environment.",
     'skills.tailwindcss.description': "Design beautiful, modern websites faster with a utility-first CSS framework.",
-    'skills.azurecloud.description': "Utilize Amazon Web Services to build and deploy scalable, reliable, and secure applications.",
+    'skills.azurecloud.description': "Use Microsoft Azure to build and deploy scalable, reliable, and secure applications.",
     'skills.bootstrap.description': "Quickly create responsive and appealing web designs using a popular CSS framework.",
     'skills.mysql.description': "Manage and organize relational databases efficiently for data-driven applications.",
-    'skills.prometheus.description': "Monitoring and alerting system that  to provide real-time insights into system performance.",
+    'skills.prometheus.description': "Monitoring and alerting system that provides real-time insights into system performance.",
     'skills.grafana.description': "Visualize, monitor, and analyse data from diverse sources through fully customizable dashboards.",
     'skills.kubernetes.description': "Automates deployment, scaling, and management of containerized applications.",
     'skills.helm.description': "Simplify the deployment, configuration, and versioning of applications on Kubernetes through reusable charts.",
@@ -79,8 +112,8 @@ export default {
 
     'experience': 'Experience',
     'studies': 'Studies',
-    'siteConfig.jobTitle': "Full Stack Developer",
-    'siteConfig.jobDescription': "Fullstack developer passionate about Web development and DevOps. With strong professional experience, I support you in your projects in France or internationally using React/NextJS.",
+    'siteConfig.jobTitle': "Full-Stack & DevOps Developer",
+    'siteConfig.jobDescription': "Full-stack & DevOps developer with 7 years of experience. I design and ship web applications to production (Next.js, TypeScript), with AI-powered features. Freelance, fully remote, available now.",
 
 
     'projects.title': "Projects",
@@ -91,7 +124,24 @@ export default {
     'projects.personal': "Personal",
     'projects.professional': "Professional",
 
-    'projects.andromeda.description': "Elegant restaurant showcase website for an Italian dining experience, built with React and Next.js.",
+    // Project page tab titles
+    'projects.tabs.configurator3d': "3D configurator",
+    'projects.tabs.mobile': "Mobile",
+    'projects.tabs.invoiceDashboard': "Invoice dashboard",
+    'projects.tabs.invoiceDetail': "Invoice detail",
+    'projects.tabs.humanReview': "Human review",
+    'projects.tabs.homepage': "Homepage",
+    'projects.tabs.testimonials': "Testimonials",
+    'projects.tabs.countryPages': "Country pages",
+    'projects.tabs.appOverview': "App overview",
+    'projects.tabs.vocabularyArticles': "Vocabulary & articles",
+    'projects.tabs.statsMessaging': "Stats & messaging",
+    'projects.tabs.dashboardOverview': "Dashboard overview",
+    'projects.tabs.mapView': "Map view",
+    'projects.tabs.desktopOverview': "Desktop overview",
+    'projects.tabs.mobileOverview': "Mobile overview",
+
+    'projects.andromeda.description': "Dark, cinematic showcase website for an Italian restaurant.",
     'projects.andromeda.desktopdesc': "Desktop overview of the restaurant website featuring a refined dark theme, immersive visuals, and clear presentation of the menu and dining experience.",
     'projects.andromeda.mobiledesc': "Mobile overview demonstrating the responsive layout optimized for smaller screens while preserving the immersive atmosphere and usability.",
 
@@ -103,9 +153,8 @@ export default {
     'projects.andromeda.bullet2': "Immersive hero section with large typography and cinematic visuals",
     'projects.andromeda.bullet3': "Responsive design optimized for desktop and mobile devices",
     'projects.andromeda.bullet4': "Modern architecture built with React and Next.js",
-    'projects.andromeda.bullet5': "Smooth navigation and layout focused on visual storytelling",
 
-    'projects.balijewelry.description': "Online shopify shop selling Handmade silver & gold Jewelry.",
+    'projects.balijewelry.description': "Shopify store selling handmade silver and gold jewelry.",
     'projects.balijewelry.desktopdesc': "Website overview on desktop, showcasing the clean and elegant design that highlights the jewelry products, with intuitive navigation and a seamless shopping experience.",
     'projects.balijewelry.mobiledesc': "Website overview on mobile, showcasing the responsive design that adapts to smaller screens while maintaining usability and visual appeal.",
 
@@ -132,7 +181,7 @@ export default {
     'projects.nextdashboard.bullet4': "Server-side data fetching with Next.js",
     'projects.nextdashboard.bullet5': "Responsive UI optimized for desktop and mobile built with modern Next.js architecture",
 
-    'projects.swanlessons.description': "Online language-teaching landing page for a certified French and English teacher.",
+    'projects.swanlessons.description': "Landing page for an online French and English teacher.",
     'projects.swanlessons.desktopdesc': "Desktop overview showing a warm, conversion-focused hero, clear service sections, testimonials, and frictionless WhatsApp call-to-actions.",
     'projects.swanlessons.mobiledesc': "Mobile overview highlighting responsive layouts, readable typography, and quick access to free-trial booking from smaller screens.",
     'projects.swanlessons.detailsdesc': `Design and development of a bilingual teaching website built to present services clearly and convert visitors into trial bookings.
@@ -142,8 +191,9 @@ export default {
     'projects.swanlessons.bullet2': "Bilingual positioning and content blocks tailored to French/English learners",
     'projects.swanlessons.bullet3': "Trust elements integration: teacher credentials, social proof, and transparent pricing",
     'projects.swanlessons.bullet4': "Responsive UI built with React, Next.js, and Tailwind CSS",
+    'projects.swanlessons.bullet5': "Content managed by the teacher herself through an embedded Sanity CMS (prices, reviews, photos)",
 
-    'projects.vocabio.description': "Mobile vocabulary quiz app (Spanish & Indonesian) with real-time messaging, detailed stats and Spanish articles, focused on backend architecture.",
+    'projects.vocabio.description': "Mobile vocabulary quiz app with real-time chat and progress stats.",
     'projects.vocabio.desktopdesc': "Login screen, home with bidirectional quiz modes (French→Spanish / Spanish→French), and a live quiz question with 4 choices tagged by grammatical category and CEFR level.",
     'projects.vocabio.mobiledesc': "Language selection, vocabulary browser by category, and an Easy-Spanish article reader with tap-to-translate on underlined phrases.",
     'projects.vocabio.articlesdesc': "Account screen with detailed quiz statistics (by mode, category and CEFR level, plus most-missed words), and the real-time 1:1 messaging interface.",
@@ -157,7 +207,7 @@ export default {
     'projects.vocabio.bullet3': "Per-word, per-direction mastery tracking (new → seen → mastered) computed server-side",
     'projects.vocabio.bullet4': "JWT via Supabase Auth (Google SSO) with server-side verification, no network call per request",
     'projects.vocabio.bullet5': "Easy-Spanish articles synced from WordPress with MP3 audio and tap-to-translate",
-    'projects.dataviz.description': "Interactive data visualization platform for energy market analysis, built with Vue.js and ECharts.",
+    'projects.dataviz.description': "Interactive energy market dashboard built with Vue.js and ECharts.",
     'projects.dataviz.desktopdesc': "Desktop overview showcasing the main dashboard with market portfolio tracking, commodity charts, and key performance indicators.",
     'projects.dataviz.mapdesc': "Geographical map view enabling spatial analysis of energy data distribution and regional market insights.",
     'projects.dataviz.detailsdesc': `Development of an interactive data visualization platform focused on energy market analytics.
@@ -168,11 +218,10 @@ export default {
     'projects.dataviz.bullet3': "Portfolio performance tracking and commodity price monitoring",
     'projects.dataviz.bullet4': "Responsive single-page architecture built with Vue.js",
 
-    'projects.horizonspossibles.description': "Expat coaching website helping French families and entrepreneurs build a life abroad, built with Next.js.",
+    'projects.horizonspossibles.description': "Expat coaching website for French families and entrepreneurs.",
     'projects.horizonspossibles.desktopdesc': "Homepage hero presenting the value proposition with an immersive full-screen background, clear CTA buttons and clean navigation targeting entrepreneurs and families.",
     'projects.horizonspossibles.temoignagesdesc': "Testimonials page featuring 13 video reviews from real clients (families, entrepreneurs and future expats) displayed in a dark-themed grid layout.",
     'projects.horizonspossibles.paysdesc': "Dedicated country pages (Thaïlande, Mexique, Bali, Vietnam…) with immersive hero photos, country facts (language, currency, timezone, flight time), target profiles, strengths and watchouts.",
-    'projects.horizonspossibles.mobiledesc': "Mobile-optimized views of the homepage, testimonials grid and country pages, with a fully responsive layout adapted for smaller screens.",
     'projects.horizonspossibles.detailsdesc': `Design and development of a conversion-focused coaching website for Grégory, an expat expert helping French-speaking families and entrepreneurs relocate abroad.
         The site is built around two coaching paths (entrepreneurs and families), 9 detailed country destination pages, a 13-video testimonials page, an interactive quiz and a WhatsApp CTA.
         The site delivers a premium, high-end look while respecting the client's artistic direction, in line with their presence across social media.`,
@@ -181,7 +230,7 @@ export default {
     'projects.horizonspossibles.bullet3': "13-video testimonials page with client reviews from families and entrepreneurs",
     'projects.horizonspossibles.bullet4': "Conversion-focused structure: WhatsApp CTA, lead-qualifying quiz, and Google Analytics 4 tracking",
 
-    'projects.modularapartment3d.description': "Interactive 3D configurator for a 40 m² Scandinavian apartment, built entirely with native Three.js, with no imported 3D models.",
+    'projects.modularapartment3d.description': "3D apartment configurator in native Three.js, with no imported models.",
     'projects.modularapartment3d.tab1desc': "Real-time customization: wall-mounted, island or no kitchen, classic or Murphy bed, furniture toggles, floor and kitchen materials, day/night switch.",
     'projects.modularapartment3d.tab2desc': "Responsive interface with a collapsible bottom sheet and touch controls (orbit, zoom, pan).",
     'projects.modularapartment3d.detailsdesc': `Development of a 3D apartment configurator with Next.js and native Three.js, without React Three Fiber. Every wall, piece of furniture and cushion is generated in code. React holds the configuration state, and the Three.js scene is a standalone TypeScript class that only updates what changed.`,
@@ -191,7 +240,7 @@ export default {
     'projects.modularapartment3d.bullet4': "Shared geometries and materials, with no shader recompiles at runtime",
     'projects.modularapartment3d.bullet5': "Full WebGL resource cleanup on unmount",
 
-    'projects.invoicellmanalyzer.description': "Full-stack invoice analyzer using Gemini LLM to extract, check and review supplier invoices (FR/EN), with pgvector supplier matching.",
+    'projects.invoicellmanalyzer.description': "AI invoice extraction with Gemini, automatic checks and human review.",
     'projects.invoicellmanalyzer.desktopdesc': "Invoice dashboard showing uploaded documents grouped by status (Validated, To review, Pending) with consistency check flags automatically surfaced in the MOTIFS column.",
     'projects.invoicellmanalyzer.detaildesc': "Split view showing the original invoice document alongside Gemini-extracted fields: supplier identity (name, VAT, SIRET), invoice metadata, amounts and line items.",
     'projects.invoicellmanalyzer.reviewdesc': "Human review form flagging consistency issues detected automatically — here, a line-item sum mismatch — allowing an operator to correct extracted data before validation and export.",

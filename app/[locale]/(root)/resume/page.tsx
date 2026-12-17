@@ -1,15 +1,19 @@
 import { Metadata } from "next";
 
+import { getI18n } from "@/locales/server";
+
 import PageContainer from "@/components/common/page-container";
 import { getPagesConfig } from "@/config/pages";
-import { pagesConfigMetadata } from "@/config/page-metadata";
 import ResumeCard from "@/components/resume/resume-card";
 
 
-export const metadata: Metadata = {
-  title: pagesConfigMetadata.resume.metadata.title,
-  description: pagesConfigMetadata.resume.metadata.description,
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const i18n = await getI18n();
+  return {
+    title: i18n('resume.title'),
+    description: i18n('resume.metadata.description'),
+  };
+}
 
 export default async function ResumePage() {
   const pagesConfig = await getPagesConfig();

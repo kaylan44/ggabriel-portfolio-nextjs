@@ -4,14 +4,16 @@ import PageContainer from "@/components/common/page-container";
 import ProjectCard from "@/components/projects/project-card";
 import { ResponsiveTabs } from "@/components/ui/responsive-tabs";
 import { getProjects, ProjectInterface } from "@/config/projects";
-import { pagesConfigMetadata } from "@/config/page-metadata";
 import { getPagesConfig } from "@/config/pages";
 import { getI18n } from "@/locales/server";
 
-export const metadata: Metadata = {
-  title: pagesConfigMetadata.projects.metadata.title,
-  description: pagesConfigMetadata.projects.metadata.description,
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const i18n = await getI18n();
+  return {
+    title: i18n('projects.title'),
+    description: i18n('projects.metadata.description'),
+  };
+}
 
 const renderContent = (tabVal: string, projectArr: ProjectInterface[]) => {
   if (tabVal === "personal") {

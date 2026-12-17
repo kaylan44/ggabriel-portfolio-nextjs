@@ -8,7 +8,7 @@ import React from "react";
 import { Icons } from "@/components/common/icons";
 import { Button } from "@/components/ui/button";
 import { ExperienceInterface } from "@/config/experience";
-import { useCurrentLocale } from "@/locales/client";
+import { useCurrentLocale, useI18n } from "@/locales/client";
 
 // Helper function to extract year from date
 const getYearFromDate = (date: Date): string => {
@@ -18,11 +18,12 @@ const getYearFromDate = (date: Date): string => {
 // Helper function to get duration text
 const getDurationText = (
   startDate: Date,
-  endDate: Date | "Present"
+  endDate: Date | "Present",
+  presentLabel: string = "Present"
 ): string => {
   const startYear = getYearFromDate(startDate);
   const endYear =
-    typeof endDate === "string" ? "Present" : getYearFromDate(endDate);
+    typeof endDate === "string" ? presentLabel : getYearFromDate(endDate);
   return `${startYear} - ${endYear}`;
 };
 
@@ -32,6 +33,7 @@ interface TimelineProps {
 
 const Timeline: React.FC<TimelineProps> = ({ experiences }) => {
   const locale = useCurrentLocale();
+  const t = useI18n();
   // Sort experiences by date (most recent first)
   const sortedExperiences = [...experiences].sort((a, b) => {
     const dateA = a.endDate === "Present" ? new Date() : a.endDate;
@@ -70,7 +72,8 @@ const Timeline: React.FC<TimelineProps> = ({ experiences }) => {
                     <span className="inline-flex items-center px-3 py-1 rounded-full text-xs sm:text-sm font-medium bg-primary/10 text-primary border border-primary/20 w-fit">
                       {getDurationText(
                         experience.startDate,
-                        experience.endDate
+                        experience.endDate,
+                        t("common.present")
                       )}
                     </span>
                   </div>
@@ -104,7 +107,7 @@ const Timeline: React.FC<TimelineProps> = ({ experiences }) => {
                 asChild
               >
                 <Link href={`/${locale}/experience/${experience.id}`}>
-                  View Details
+                  {t('common.viewDetails')}
                   <Icons.chevronRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
