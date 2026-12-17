@@ -107,7 +107,7 @@ export default async function Project({ params }: ProjectPageProps) {
             target="_blank"
             rel="noopener noreferrer"
             href={project.websiteLink}>
-            {project.websiteLink.replace(/^https?:\/\//, "").replace(/\/$/, "")}
+            {project.websiteLink.replace(/\/$/, "")}
           </Link>
         </p>
       </div>
