@@ -5,6 +5,8 @@ import { GoogleAnalytics } from "@next/third-parties/google";
 import { Inter as FontSans } from "next/font/google";
 import localFont from "next/font/local";
 
+import { SpeedInsights } from "@vercel/speed-insights/next";
+
 import { Analytics } from "@/components/common/analytics";
 import { ThemeProvider } from "@/components/common/theme-provider";
 import { Toaster } from "@/components/ui/toaster";
@@ -119,6 +121,7 @@ export default function RootLayout({ children, params: { locale } }: RootLayoutP
         >
           <I18nProviderClient locale={locale}>{children}</I18nProviderClient>
           <Analytics />
+          <SpeedInsights />
           <Toaster />
         </ThemeProvider>
       </body>
