@@ -175,7 +175,7 @@ export async function createProjects(): Promise<ProjectInterface[]> {
         techStack: ["Next.js", "React", "Typescript", "Tailwind CSS", "RAG", "Vercel"],
         startDate: new Date("2026-12-18"),
         endDate: new Date("2026-12-18"),
-        companyLogoImg: orangBotChat,
+        companyLogoImg: orangBotHero,
         pagesInfoArr: [
           {
             title: i18n('projects.tabs.appOverview'),
