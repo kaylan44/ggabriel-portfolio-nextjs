@@ -232,6 +232,18 @@ export default {
     'projects.horizonspossibles.bullet3': "13-video testimonials page with client reviews from families and entrepreneurs",
     'projects.horizonspossibles.bullet4': "Conversion-focused structure: WhatsApp CTA, lead-qualifying quiz, and Google Analytics 4 tracking",
 
+    'projects.orangbot.description': "Gemini-powered business AI chatbot with RAG, streamed answers and two assistants.",
+    'projects.orangbot.tab1desc': "Chat interface with two business assistants to choose from. Each answer comes from the selected assistant's own knowledge base and lists the sources it used.",
+    'projects.orangbot.tab2desc': "Responsive layout on mobile, with a drawer for the conversation history.",
+    'projects.orangbot.detailsdesc': `Development of a business AI chatbot demo built with Next.js and the Google Gemini API.
+        One chat interface switches between two assistants: Andromeda, an Italian restaurant in London, and Luma Atelier, a fictional jewellery e-shop. Each assistant has its own system prompt, knowledge base and business rules.
+        Answers are grounded with RAG: documents are chunked and embedded with Gemini at build time into a static, versioned index. Each question is matched by cosine similarity only within the selected assistant's documents, and the answer is streamed back with its sources.`,
+    'projects.orangbot.bullet1': "Real Gemini integration (@google/genai), server-side only, with streamed answers and a Stop button",
+    'projects.orangbot.bullet2': "RAG with Gemini embeddings, cosine similarity and a relevance threshold, plus a BM25 keyword search when embeddings are unavailable",
+    'projects.orangbot.bullet3': "Two isolated business contexts with their own prompts, knowledge bases and rules (demo table requests, catalogue-only recommendations)",
+    'projects.orangbot.bullet4': "Grounding rules: no invented prices or policies, missing info acknowledged, sources shown under each answer",
+    'projects.orangbot.bullet5': "Conversation history in LocalStorage, Markdown rendering, responsive and accessible UI, tests with Vitest",
+
     'projects.modularapartment3d.description': "3D apartment configurator in native Three.js, with no imported models.",
     'projects.modularapartment3d.tab1desc': "Real-time customization: wall-mounted, island or no kitchen, classic or Murphy bed, furniture toggles, floor and kitchen materials, day/night switch.",
     'projects.modularapartment3d.tab2desc': "Responsive interface with a collapsible bottom sheet and touch controls (orbit, zoom, pan).",

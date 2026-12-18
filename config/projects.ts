@@ -1,5 +1,8 @@
 import { getI18n } from "@/locales/server";
 import { ValidCategory, ValidExpType, ValidSkills } from "./constants";
+import orangBotHero from "@/public/projects/orang-bot/orang-bot-hero.png";
+import orangBotChat from "@/public/projects/orang-bot/orang-bot-chat-andromeda.png";
+import orangBotMobile from "@/public/projects/orang-bot/orang-bot-mobile.png";
 import modularApartmentHero from "@/public/projects/modular-apartment-3d/modular-apartment-3d-hero.png";
 import modularApartmentNightIsland from "@/public/projects/modular-apartment-3d/modular-apartment-3d-night-island.png";
 import modularApartmentMobile from "@/public/projects/modular-apartment-3d/modular-apartment-3d-mobile.png";
@@ -159,6 +162,48 @@ export async function createProjects(): Promise<ProjectInterface[]> {
 
   return (
     [
+      {
+        id: "orang-bot",
+        companyName: "OrangBot",
+        type: "Personal",
+        category: ["Full Stack", "AI"],
+        shortDescription:
+          i18n('projects.orangbot.description'),
+        websiteLink:
+          "https://orang-bot.vercel.app/",
+        githubLink: "https://github.com/kaylan44/orang-bot",
+        techStack: ["Next.js", "React", "Typescript", "Tailwind CSS", "RAG", "Vercel"],
+        startDate: new Date("2026-12-18"),
+        endDate: new Date("2026-12-18"),
+        companyLogoImg: orangBotChat,
+        pagesInfoArr: [
+          {
+            title: i18n('projects.tabs.appOverview'),
+            description:
+              i18n('projects.orangbot.tab1desc'),
+            imgArr: [orangBotHero, orangBotChat],
+          },
+          {
+            title: i18n('projects.tabs.mobile'),
+            description:
+              i18n('projects.orangbot.tab2desc'),
+            imgArr: [orangBotMobile],
+            imgDisplay: "phone",
+          },
+        ],
+        descriptionDetails: {
+          paragraphs: [
+            i18n('projects.orangbot.detailsdesc'),
+          ],
+          bullets: [
+            i18n('projects.orangbot.bullet1'),
+            i18n('projects.orangbot.bullet2'),
+            i18n('projects.orangbot.bullet3'),
+            i18n('projects.orangbot.bullet4'),
+            i18n('projects.orangbot.bullet5'),
+          ],
+        },
+      },
       {
         id: "modular-apartment-3d",
         companyName: "Modular Apartment 3D",

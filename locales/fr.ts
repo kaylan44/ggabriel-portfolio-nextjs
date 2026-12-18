@@ -230,6 +230,18 @@ export default {
     'projects.horizonspossibles.bullet3': "Page témoignages avec 13 vidéos de clients (familles et entrepreneurs)",
     'projects.horizonspossibles.bullet4': "Structure orientée conversion : CTA WhatsApp, quiz de qualification et tracking Google Analytics 4",
 
+    'projects.orangbot.description': "Chatbot IA métier propulsé par Gemini, avec RAG, réponses en streaming et deux assistants.",
+    'projects.orangbot.tab1desc': "Interface de chat avec deux assistants métier au choix. Chaque réponse s'appuie sur la base de connaissances de l'assistant sélectionné et affiche les sources utilisées.",
+    'projects.orangbot.tab2desc': "Mise en page responsive sur mobile, avec un tiroir pour l'historique des conversations.",
+    'projects.orangbot.detailsdesc': `Développement d'une démo de chatbot IA métier avec Next.js et l'API Google Gemini.
+        Une seule interface de chat bascule entre deux assistants : Andromeda, un restaurant italien à Londres, et Luma Atelier, une bijouterie en ligne fictive. Chaque assistant a son propre prompt système, sa base de connaissances et ses règles métier.
+        Les réponses s'appuient sur un RAG : les documents sont découpés et vectorisés avec Gemini au build dans un index statique et versionné. Chaque question est comparée par similarité cosinus aux seuls documents de l'assistant sélectionné, et la réponse est renvoyée en streaming avec ses sources.`,
+    'projects.orangbot.bullet1': "Vraie intégration de Gemini (@google/genai), uniquement côté serveur, avec réponses en streaming et bouton Stop",
+    'projects.orangbot.bullet2': "RAG avec embeddings Gemini, similarité cosinus et seuil de pertinence, plus une recherche par mots-clés BM25 quand les embeddings sont indisponibles",
+    'projects.orangbot.bullet3': "Deux contextes métier isolés, chacun avec ses prompts, sa base de connaissances et ses règles (demandes de table fictives, recommandations limitées au catalogue)",
+    'projects.orangbot.bullet4': "Règles d'ancrage : aucun prix ni politique inventés, informations manquantes signalées, sources affichées sous chaque réponse",
+    'projects.orangbot.bullet5': "Historique des conversations en LocalStorage, rendu Markdown, interface responsive et accessible, tests avec Vitest",
+
     'projects.modularapartment3d.description': "Configurateur 3D d'appartement en Three.js natif, sans modèle importé.",
     'projects.modularapartment3d.tab1desc': "Personnalisation en temps réel : cuisine murale, en îlot ou absente, lit classique ou escamotable, mobilier activable, matériaux du sol et de la cuisine, passage jour/nuit.",
     'projects.modularapartment3d.tab2desc': "Interface responsive avec panneau coulissant et contrôles tactiles (orbite, zoom, pan).",
