@@ -54,8 +54,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: siteConfig.ogImage,
-        width: 1130,
-        height: 668,
+        width: 1200,
+        height: 630,
         alt: siteConfig.name,
       },
     ],
@@ -67,8 +67,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: siteConfig.ogImage,
-        width: 1130,
-        height: 668,
+        width: 1200,
+        height: 630,
         alt: siteConfig.name,
       },
     ],
