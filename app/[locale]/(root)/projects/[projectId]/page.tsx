@@ -120,6 +120,7 @@ export default async function Project({ params }: ProjectPageProps) {
         <ProjectDescription
           paragraphs={project.descriptionDetails.paragraphs}
           bullets={project.descriptionDetails.bullets}
+          sections={project.descriptionDetails.sections}
         />
       </div>
 
