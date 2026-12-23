@@ -128,6 +128,8 @@ export default {
 
     // Project page tab titles
     'projects.tabs.configurator3d': "Configurateur 3D",
+    'projects.tabs.clientSite': "Site client",
+    'projects.tabs.admin': "Admin",
     'projects.tabs.mobile': "Mobile",
     'projects.tabs.invoiceDashboard': "Tableau de bord des factures",
     'projects.tabs.invoiceDetail': "Détail d'une facture",
@@ -229,6 +231,21 @@ export default {
     'projects.horizonspossibles.bullet2': "9 pages pays avec données clés, profils, points forts/vigilances et système de notation comparative",
     'projects.horizonspossibles.bullet3': "Page témoignages avec 13 vidéos de clients (familles et entrepreneurs)",
     'projects.horizonspossibles.bullet4': "Structure orientée conversion : CTA WhatsApp, quiz de qualification et tracking Google Analytics 4",
+
+    'projects.oasiumwellness.description': "Site et plateforme de réservation pour un studio de bien-être fictif à Singapour, avec admin ouvert à tous.",
+    'projects.oasiumwellness.tab1desc': "Site public avec recherche de séances, catalogue d'activités et calendrier des cours affichant les places restantes.",
+    'projects.oasiumwellness.tab2desc': "Vue d'ensemble de l'activité du studio (réservations, taux d'occupation, revenus) et calendrier de toutes les séances.",
+    'projects.oasiumwellness.tab3desc': "Interface responsive, de la réservation à l'admin, avec un sélecteur de jour adapté au téléphone.",
+    'projects.oasiumwellness.detailsdesc': "Développement d'un site vitrine et d'une plateforme de réservation avec Next.js, Supabase et PostgreSQL. Le projet réunit un site client et un admin, reliés à la même base de données. Les données de démo sont réinitialisées chaque nuit.",
+    'projects.oasiumwellness.clientdesc': "Les visiteurs découvrent le studio et réservent un cours collectif ou une séance individuelle sans créer de compte, avec un paiement simulé.",
+    'projects.oasiumwellness.clientbullet1': "Réservation sans compte : recherche, calendrier, choix du praticien et confirmation avec référence",
+    'projects.oasiumwellness.clientbullet2': "Règles métier dans PostgreSQL : capacité, qualifications et conflits d'horaires, même en cas de réservations simultanées",
+    'projects.oasiumwellness.clientbullet3': "Validation des formulaires avec Zod et limitation du nombre d'écritures",
+    'projects.oasiumwellness.clientbullet4': "Parcours de réservation testés avec Playwright, sur desktop et mobile",
+    'projects.oasiumwellness.admindesc': "L'admin est accessible en un clic et ouvert à tous, pour que chacun puisse tester la gestion du studio.",
+    'projects.oasiumwellness.adminbullet1': "Gestion des réservations, du calendrier, des activités, de l'équipe, des clients, des retraites et des réglages",
+    'projects.oasiumwellness.adminbullet2': "Noms et e-mails des visiteurs masqués directement par les vues de la base de données",
+    'projects.oasiumwellness.adminbullet3': "Accès à la base uniquement côté serveur, et règles de la base testées avec Vitest",
 
     'projects.orangbot.description': "Chatbot IA métier propulsé par Gemini, avec RAG, réponses en streaming et deux assistants.",
     'projects.orangbot.tab1desc': "Interface de chat avec deux assistants métier au choix. Chaque réponse s'appuie sur la base de connaissances de l'assistant sélectionné et affiche les sources utilisées.",

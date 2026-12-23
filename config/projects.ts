@@ -1,5 +1,14 @@
 import { getI18n } from "@/locales/server";
 import { ValidCategory, ValidExpType, ValidSkills } from "./constants";
+import oasiumHero from "@/public/projects/oasium-wellness/oasium-wellness-hero.png";
+import oasiumActivities from "@/public/projects/oasium-wellness/oasium-wellness-activities.png";
+import oasiumBooking from "@/public/projects/oasium-wellness/oasium-wellness-booking.png";
+import oasiumAdmin from "@/public/projects/oasium-wellness/oasium-wellness-admin.png";
+import oasiumAdminCalendar from "@/public/projects/oasium-wellness/oasium-wellness-admin-calendar.png";
+import oasiumMobile from "@/public/projects/oasium-wellness/oasium-wellness-mobile.png";
+import oasiumMobileBooking from "@/public/projects/oasium-wellness/oasium-wellness-mobile-booking.png";
+import oasiumMobileActivity from "@/public/projects/oasium-wellness/oasium-wellness-mobile-activity.png";
+import oasiumMobileAdmin from "@/public/projects/oasium-wellness/oasium-wellness-mobile-admin.png";
 import orangBotHero from "@/public/projects/orang-bot/orang-bot-hero.png";
 import orangBotChat from "@/public/projects/orang-bot/orang-bot-chat-andromeda.png";
 import orangBotMobile from "@/public/projects/orang-bot/orang-bot-mobile.png";
@@ -46,9 +55,17 @@ interface PagesInfoInterface {
   videoSrc?: string;
 }
 
-interface DescriptionDetailsInterface {
+interface DescriptionSectionInterface {
+  title: string;
   paragraphs: string[];
   bullets: string[];
+}
+
+export interface DescriptionDetailsInterface {
+  paragraphs: string[];
+  bullets: string[];
+  /** Titled parts shown after the intro, e.g. client website and admin. */
+  sections?: DescriptionSectionInterface[];
 }
 
 export interface ProjectInterface {
@@ -162,6 +179,69 @@ export async function createProjects(): Promise<ProjectInterface[]> {
 
   return (
     [
+      {
+        id: "oasium-wellness",
+        companyName: "Oasium Wellness",
+        type: "Personal",
+        category: ["Full Stack", "UI/UX"],
+        shortDescription:
+          i18n('projects.oasiumwellness.description'),
+        websiteLink:
+          "https://oasium-wellness.vercel.app/",
+        githubLink: "https://github.com/kaylan44/oasium-wellness",
+        techStack: ["Next.js", "React", "Typescript", "Tailwind CSS", "Supabase", "PostgreSQL", "Vercel"],
+        startDate: new Date("2026-12-22"),
+        endDate: new Date("2026-12-23"),
+        companyLogoImg: oasiumHero,
+        pagesInfoArr: [
+          {
+            title: i18n('projects.tabs.clientSite'),
+            description:
+              i18n('projects.oasiumwellness.tab1desc'),
+            imgArr: [oasiumHero, oasiumActivities, oasiumBooking],
+          },
+          {
+            title: i18n('projects.tabs.admin'),
+            description:
+              i18n('projects.oasiumwellness.tab2desc'),
+            imgArr: [oasiumAdmin, oasiumAdminCalendar],
+          },
+          {
+            title: i18n('projects.tabs.mobile'),
+            description:
+              i18n('projects.oasiumwellness.tab3desc'),
+            imgArr: [oasiumMobile, oasiumMobileBooking, oasiumMobileActivity, oasiumMobileAdmin],
+            imgDisplay: "phone",
+          },
+        ],
+        descriptionDetails: {
+          paragraphs: [
+            i18n('projects.oasiumwellness.detailsdesc'),
+          ],
+          bullets: [],
+          sections: [
+            {
+              title: i18n('projects.tabs.clientSite'),
+              paragraphs: [i18n('projects.oasiumwellness.clientdesc')],
+              bullets: [
+                i18n('projects.oasiumwellness.clientbullet1'),
+                i18n('projects.oasiumwellness.clientbullet2'),
+                i18n('projects.oasiumwellness.clientbullet3'),
+                i18n('projects.oasiumwellness.clientbullet4'),
+              ],
+            },
+            {
+              title: i18n('projects.tabs.admin'),
+              paragraphs: [i18n('projects.oasiumwellness.admindesc')],
+              bullets: [
+                i18n('projects.oasiumwellness.adminbullet1'),
+                i18n('projects.oasiumwellness.adminbullet2'),
+                i18n('projects.oasiumwellness.adminbullet3'),
+              ],
+            },
+          ],
+        },
+      },
       {
         id: "orang-bot",
         companyName: "OrangBot",
