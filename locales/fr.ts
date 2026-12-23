@@ -128,6 +128,8 @@ export default {
 
     // Project page tab titles
     'projects.tabs.configurator3d': "Configurateur 3D",
+    'projects.tabs.clientSite': "Site client",
+    'projects.tabs.admin': "Admin",
     'projects.tabs.mobile': "Mobile",
     'projects.tabs.invoiceDashboard': "Tableau de bord des factures",
     'projects.tabs.invoiceDetail': "Détail d'une facture",
@@ -229,6 +231,33 @@ export default {
     'projects.horizonspossibles.bullet2': "9 pages pays avec données clés, profils, points forts/vigilances et système de notation comparative",
     'projects.horizonspossibles.bullet3': "Page témoignages avec 13 vidéos de clients (familles et entrepreneurs)",
     'projects.horizonspossibles.bullet4': "Structure orientée conversion : CTA WhatsApp, quiz de qualification et tracking Google Analytics 4",
+
+    'projects.oasiumwellness.description': "Site et plateforme de réservation pour un studio de bien-être fictif à Singapour, avec admin ouvert à tous.",
+    'projects.oasiumwellness.tab1desc': "Site public avec recherche de séances, catalogue d'activités et calendrier des cours affichant les places restantes.",
+    'projects.oasiumwellness.tab2desc': "Vue d'ensemble de l'activité du studio (réservations, taux d'occupation, revenus) et calendrier de toutes les séances.",
+    'projects.oasiumwellness.tab3desc': "Interface responsive, de la réservation à l'admin, avec un sélecteur de jour adapté au téléphone.",
+    'projects.oasiumwellness.detailsdesc': "Développement d'un site vitrine et d'une plateforme de réservation avec Next.js, Supabase et PostgreSQL. Le projet réunit un site client et un admin, reliés à la même base de données. Les données de démo sont réinitialisées chaque nuit.",
+    'projects.oasiumwellness.clientdesc': "Les visiteurs découvrent le studio et réservent un cours collectif ou une séance individuelle sans créer de compte, avec un paiement simulé.",
+    'projects.oasiumwellness.clientbullet1': "Réservation sans compte : recherche, calendrier, choix du praticien et confirmation avec référence",
+    'projects.oasiumwellness.clientbullet2': "Règles métier dans PostgreSQL : capacité, qualifications et conflits d'horaires, même en cas de réservations simultanées",
+    'projects.oasiumwellness.clientbullet3': "Validation des formulaires avec Zod et limitation du nombre d'écritures",
+    'projects.oasiumwellness.clientbullet4': "Parcours de réservation testés avec Playwright, sur desktop et mobile",
+    'projects.oasiumwellness.admindesc': "L'admin est accessible en un clic et ouvert à tous, pour que chacun puisse tester la gestion du studio.",
+    'projects.oasiumwellness.adminbullet1': "Gestion des réservations, du calendrier, des activités, de l'équipe, des clients, des retraites et des réglages",
+    'projects.oasiumwellness.adminbullet2': "Noms et e-mails des visiteurs masqués directement par les vues de la base de données",
+    'projects.oasiumwellness.adminbullet3': "Accès à la base uniquement côté serveur, et règles de la base testées avec Vitest",
+
+    'projects.orangbot.description': "Chatbot IA métier propulsé par Gemini, avec RAG, réponses en streaming et deux assistants.",
+    'projects.orangbot.tab1desc': "Interface de chat avec deux assistants métier au choix. Chaque réponse s'appuie sur la base de connaissances de l'assistant sélectionné et affiche les sources utilisées.",
+    'projects.orangbot.tab2desc': "Mise en page responsive sur mobile, avec un tiroir pour l'historique des conversations.",
+    'projects.orangbot.detailsdesc': `Développement d'une démo de chatbot IA métier avec Next.js et l'API Google Gemini.
+        Une seule interface de chat bascule entre deux assistants : Andromeda, un restaurant italien à Londres, et Luma Atelier, une bijouterie en ligne fictive. Chaque assistant a son propre prompt système, sa base de connaissances et ses règles métier.
+        Les réponses s'appuient sur un RAG : les documents sont découpés et vectorisés avec Gemini au build dans un index statique et versionné. Chaque question est comparée par similarité cosinus aux seuls documents de l'assistant sélectionné, et la réponse est renvoyée en streaming avec ses sources.`,
+    'projects.orangbot.bullet1': "Vraie intégration de Gemini (@google/genai), uniquement côté serveur, avec réponses en streaming et bouton Stop",
+    'projects.orangbot.bullet2': "RAG avec embeddings Gemini, similarité cosinus et seuil de pertinence, plus une recherche par mots-clés BM25 quand les embeddings sont indisponibles",
+    'projects.orangbot.bullet3': "Deux contextes métier isolés, chacun avec ses prompts, sa base de connaissances et ses règles (demandes de table fictives, recommandations limitées au catalogue)",
+    'projects.orangbot.bullet4': "Règles d'ancrage : aucun prix ni politique inventés, informations manquantes signalées, sources affichées sous chaque réponse",
+    'projects.orangbot.bullet5': "Historique des conversations en LocalStorage, rendu Markdown, interface responsive et accessible, tests avec Vitest",
 
     'projects.modularapartment3d.description': "Configurateur 3D d'appartement en Three.js natif, sans modèle importé.",
     'projects.modularapartment3d.tab1desc': "Personnalisation en temps réel : cuisine murale, en îlot ou absente, lit classique ou escamotable, mobilier activable, matériaux du sol et de la cuisine, passage jour/nuit.",

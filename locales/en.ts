@@ -128,6 +128,8 @@ export default {
 
     // Project page tab titles
     'projects.tabs.configurator3d': "3D configurator",
+    'projects.tabs.clientSite': "Client website",
+    'projects.tabs.admin': "Admin",
     'projects.tabs.mobile': "Mobile",
     'projects.tabs.invoiceDashboard': "Invoice dashboard",
     'projects.tabs.invoiceDetail': "Invoice detail",
@@ -231,6 +233,33 @@ export default {
     'projects.horizonspossibles.bullet2': "9 country destination pages with facts, profiles, strengths/watchouts and a comparison scoring system",
     'projects.horizonspossibles.bullet3': "13-video testimonials page with client reviews from families and entrepreneurs",
     'projects.horizonspossibles.bullet4': "Conversion-focused structure: WhatsApp CTA, lead-qualifying quiz, and Google Analytics 4 tracking",
+
+    'projects.oasiumwellness.description': "Website and booking platform for a fictional wellness studio in Singapore, with an admin open to everyone.",
+    'projects.oasiumwellness.tab1desc': "Public website with session search, an activity catalogue and a class calendar showing the places left.",
+    'projects.oasiumwellness.tab2desc': "Overview of the studio's activity (bookings, occupancy, revenue) and a calendar of every session.",
+    'projects.oasiumwellness.tab3desc': "Responsive interface from booking to admin, with a day picker designed for phones.",
+    'projects.oasiumwellness.detailsdesc': "Development of a website and booking platform with Next.js, Supabase and PostgreSQL. The project combines a client website and an admin, both connected to the same database. The demo data is reset every night.",
+    'projects.oasiumwellness.clientdesc': "Visitors discover the studio and book a group class or an individual session without creating an account, with a simulated payment.",
+    'projects.oasiumwellness.clientbullet1': "Guest booking: search, calendar, choice of practitioner and confirmation with a reference",
+    'projects.oasiumwellness.clientbullet2': "Business rules in PostgreSQL: capacity, qualifications and schedule conflicts, even with simultaneous bookings",
+    'projects.oasiumwellness.clientbullet3': "Form validation with Zod and rate-limited writes",
+    'projects.oasiumwellness.clientbullet4': "Booking journeys tested with Playwright, on desktop and mobile",
+    'projects.oasiumwellness.admindesc': "The admin is available in one click and open to everyone, so that anyone can try managing the studio.",
+    'projects.oasiumwellness.adminbullet1': "Management of bookings, calendar, activities, staff, customers, retreats and settings",
+    'projects.oasiumwellness.adminbullet2': "Visitor names and emails masked directly by the database views",
+    'projects.oasiumwellness.adminbullet3': "Server-only database access, with database rules tested with Vitest",
+
+    'projects.orangbot.description': "Gemini-powered business AI chatbot with RAG, streamed answers and two assistants.",
+    'projects.orangbot.tab1desc': "Chat interface with two business assistants to choose from. Each answer comes from the selected assistant's own knowledge base and lists the sources it used.",
+    'projects.orangbot.tab2desc': "Responsive layout on mobile, with a drawer for the conversation history.",
+    'projects.orangbot.detailsdesc': `Development of a business AI chatbot demo built with Next.js and the Google Gemini API.
+        One chat interface switches between two assistants: Andromeda, an Italian restaurant in London, and Luma Atelier, a fictional jewellery e-shop. Each assistant has its own system prompt, knowledge base and business rules.
+        Answers are grounded with RAG: documents are chunked and embedded with Gemini at build time into a static, versioned index. Each question is matched by cosine similarity only within the selected assistant's documents, and the answer is streamed back with its sources.`,
+    'projects.orangbot.bullet1': "Real Gemini integration (@google/genai), server-side only, with streamed answers and a Stop button",
+    'projects.orangbot.bullet2': "RAG with Gemini embeddings, cosine similarity and a relevance threshold, plus a BM25 keyword search when embeddings are unavailable",
+    'projects.orangbot.bullet3': "Two isolated business contexts with their own prompts, knowledge bases and rules (demo table requests, catalogue-only recommendations)",
+    'projects.orangbot.bullet4': "Grounding rules: no invented prices or policies, missing info acknowledged, sources shown under each answer",
+    'projects.orangbot.bullet5': "Conversation history in LocalStorage, Markdown rendering, responsive and accessible UI, tests with Vitest",
 
     'projects.modularapartment3d.description': "3D apartment configurator in native Three.js, with no imported models.",
     'projects.modularapartment3d.tab1desc': "Real-time customization: wall-mounted, island or no kitchen, classic or Murphy bed, furniture toggles, floor and kitchen materials, day/night switch.",
