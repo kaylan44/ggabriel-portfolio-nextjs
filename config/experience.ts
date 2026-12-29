@@ -28,15 +28,16 @@ export async function getExperiences(): Promise<ExperienceInterface[]> {
       position: i18n("experience.freelance.position"),
       company: "Freelance",
       location: "Remote",
-      startDate: new Date("2025-10-01"),
+      startDate: new Date("2024-11-01"),
       endDate: "Present",
       description: [
         i18n("experience.freelance.description1"),
         i18n("experience.freelance.description2"),
         i18n("experience.freelance.description3"),
         i18n("experience.freelance.description4"),
+        i18n("experience.freelance.description5"),
       ],
-      skills: ["React", "Next.js", "React Native", "Typescript", "Node.js", "Java", "PostgreSQL", "Supabase", "Docker", "CI/CD", "Vercel"],
+      skills: ["React", "Next.js", "React Native", "Typescript", "Node.js", "Python", "Java", "SQL", "PostgreSQL", "Supabase", "Docker", "CI/CD", "Vercel"],
       logo: freelanceLogo,
     },
     {

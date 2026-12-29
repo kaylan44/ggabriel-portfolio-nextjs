@@ -84,9 +84,10 @@ export default {
     // Expériences professionnelles
     'experience.freelance.position': "Développeur Fullstack Freelance & DevOps",
     'experience.freelance.description1': "Conception et développement d'applications web et mobile modernes (React / Next.js / React Native), avec des services backend Node.js et Java et intégration de bases de données SQL / Supabase.",
-    'experience.freelance.description2': "Prise en charge complète des projets, de la définition des besoins jusqu'au déploiement et à la maintenance.",
-    'experience.freelance.description3': "Intégration d'outils de développement assisté par IA (Claude Code) pour optimiser les workflows et améliorer les processus de livraison.",
-    'experience.freelance.description4': "Conseil technique et prise de décisions orientées produit pour des clients dans divers secteurs d'activité.",
+    'experience.freelance.description2': "ISOTROP (simulation 3D, nov. 2024 – nov. 2025) : applications web vitrines, catalogue produits en base de données et gestion des comptes (React, Python, SQL).",
+    'experience.freelance.description3': "Prise en charge complète des projets, de la définition des besoins jusqu'au déploiement et à la maintenance.",
+    'experience.freelance.description4': "Intégration d'outils de développement assisté par IA (Claude Code) pour optimiser les workflows et améliorer les processus de livraison.",
+    'experience.freelance.description5': "Conseil technique et prise de décisions orientées produit pour des clients dans divers secteurs d'activité.",
 
     'experience.cultura.position': "Ingénieur DevOps",
     'experience.cultura.description1': "Mise en place et développement d'outils de monitoring et de visualisation (Prometheus/Grafana/AlertManager), ainsi que gestion du monitoring et des alertes pour les environnements hors production et production.",
@@ -116,7 +117,7 @@ export default {
     'experience': 'Expérience',
     'studies': 'Etudes',
     'siteConfig.jobTitle': "Développeur Full-Stack & DevOps",
-    'siteConfig.jobDescription': "Développeur full-stack & DevOps, 7 ans d'expérience. Je conçois et mets en production des applications web (Next.js, TypeScript), avec des fonctionnalités IA. Freelance en full remote, disponible maintenant.",
+    'siteConfig.jobDescription': "Développeur full-stack & DevOps, 8 ans d'expérience. Je conçois et mets en production des applications web (Next.js, TypeScript), avec des fonctionnalités IA. Freelance en full remote, disponible maintenant.",
 
     'projects.title': "Projets",
     'projects.description': "Présentation de projets marquants et de réalisations techniques.",
