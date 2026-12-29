@@ -83,9 +83,10 @@ export default {
     // Experience entries
     'experience.freelance.position': "Freelance Fullstack Developer & DevOps",
     'experience.freelance.description1': "Design and development of modern web and mobile applications (React / Next.js / React Native), with Node.js and Java backend services and SQL/Supabase database integration.",
-    'experience.freelance.description2': "End-to-end project ownership, from requirements definition through to deployment and ongoing maintenance.",
-    'experience.freelance.description3': "Integration of AI-assisted development tools (Claude Code) to streamline workflows and improve delivery processes.",
-    'experience.freelance.description4': "Technical consulting and product-oriented decision-making for clients across various industries.",
+    'experience.freelance.description2': "ISOTROP (3D simulation, Nov 2024 – Nov 2025): product showcase web apps, database-driven catalogue and user accounts (React, Python, SQL).",
+    'experience.freelance.description3': "End-to-end project ownership, from requirements definition through to deployment and ongoing maintenance.",
+    'experience.freelance.description4': "Integration of AI-assisted development tools (Claude Code) to streamline workflows and improve delivery processes.",
+    'experience.freelance.description5': "Technical consulting and product-oriented decision-making for clients across various industries.",
 
     'experience.cultura.position': "DevOps Engineer",
     'experience.cultura.description1': "Implementation and development of monitoring and visualization tools (Prometheus/Grafana/AlertManager), as well as management of monitoring and alerting for non-production and production environments.",
@@ -115,7 +116,7 @@ export default {
     'experience': 'Experience',
     'studies': 'Studies',
     'siteConfig.jobTitle': "Full-Stack & DevOps Developer",
-    'siteConfig.jobDescription': "Full-stack & DevOps developer with 7 years of experience. I design and ship web applications to production (Next.js, TypeScript), with AI-powered features. Freelance, fully remote, available now.",
+    'siteConfig.jobDescription': "Full-stack & DevOps developer with 8 years of experience. I design and ship web applications to production (Next.js, TypeScript), with AI-powered features. Freelance, fully remote, available now.",
 
 
     'projects.title': "Projects",
